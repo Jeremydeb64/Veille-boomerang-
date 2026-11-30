@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T02:57:37.123792+00:00",
+ "generated_at": "2026-11-30T14:29:43.560713+00:00",
  "window_hours": 72,
  "sources": [
   {
@@ -24,7 +24,7 @@
    "url": "https://www.rts.ch/info/?format=rss/news",
    "ok": true,
    "items_in_feed": 25,
-   "kept": 25
+   "kept": 24
   },
   {
    "name": "RTS Sport",
@@ -56,7 +56,7 @@
    "url": "https://www.cominmag.ch/feed/",
    "ok": true,
    "items_in_feed": 20,
-   "kept": 0
+   "kept": 6
   },
   {
    "name": "Blog du Modérateur",
@@ -64,7 +64,7 @@
    "url": "https://www.blogdumoderateur.com/feed/",
    "ok": true,
    "items_in_feed": 30,
-   "kept": 4
+   "kept": 5
   },
   {
    "name": "CB News",
@@ -78,8 +78,9 @@
    "name": "Siècle Digital",
    "section": "com-france",
    "url": "https://siecledigital.fr/feed/",
-   "ok": false,
-   "error": "TimeoutError: The read operation timed out"
+   "ok": true,
+   "items_in_feed": 20,
+   "kept": 6
   },
   {
    "name": "Abondance",
@@ -87,7 +88,7 @@
    "url": "https://www.abondance.com/feed",
    "ok": true,
    "items_in_feed": 20,
-   "kept": 3
+   "kept": 4
   },
   {
    "name": "Adweek",
@@ -95,7 +96,7 @@
    "url": "https://www.adweek.com/feed/",
    "ok": true,
    "items_in_feed": 10,
-   "kept": 3
+   "kept": 7
   },
   {
    "name": "Digiday",
@@ -103,7 +104,7 @@
    "url": "https://digiday.com/feed/",
    "ok": true,
    "items_in_feed": 15,
-   "kept": 1
+   "kept": 6
   },
   {
    "name": "HugoDécrypte (podcast)",
@@ -111,7 +112,7 @@
    "url": "https://feeds.acast.com/public/shows/95497e34-ecc2-596a-b910-bb3342918621",
    "ok": true,
    "items_in_feed": 2037,
-   "kept": 5
+   "kept": 4
   }
  ]
 }
