@@ -1,7 +1,63 @@
 {
- "generated_at": "2026-11-29T20:55:20.058455+00:00",
+ "generated_at": "2026-11-30T02:57:37.123792+00:00",
  "window_hours": 72,
  "articles": [
+  {
+   "title": "En République démocratique du Congo, l'épidémie d'Ebola a fait plus de 6000 morts",
+   "link": "https://www.letemps.ch/sciences/sante/en-republique-democratique-du-congo-l-epidemie-d-ebola-a-fait-plus-de-6000-morts",
+   "date": "2026-11-30T03:03:24+01:00",
+   "summary": "L'épidémie d'Ebola comptabilise, dimanche, plus de 12 000 cas confirmés en RDC, selon les autorités. Mais ces chiffres pourraient être sous-estimés. La riposte sanitaire a été confrontée ces dernières semaines à une recrudescence d'attaques meurtrières Un peu plus de six mois…",
+   "source": "Le Temps",
+   "section": "romandie"
+  },
+  {
+   "title": "Une mission spatiale chinoise de retour sur terre à bord du vaisseau Shenzhou-23, un «succès total»",
+   "link": "https://www.letemps.ch/sciences/une-mission-spatiale-chinoise-de-retour-sur-terre-a-bord-du-vaisseau-shenzhou-23-un-succes-total",
+   "date": "2026-11-30T02:40:10+01:00",
+   "summary": "Transportant les Chinois Zhang Zhiyuan et Li Jiayine, ainsi que le Pakistanais Muhammad Zeeshan Ali, le vaisseau Shenzhou-23, qui s'était arrimé au laboratoire spatial en mai, a atterri sur le site de Dongfeng, en Chine. Les trois astronautes sont en bonne condition physique, a…",
+   "source": "Le Temps",
+   "section": "romandie"
+  },
+  {
+   "title": "En direct, Moyen-Orient – Israël approuve un «déploiement pilote» de la Force internationale chargée de sécuriser Gaza",
+   "link": "https://www.letemps.ch/monde/moyenorient/en-direct-moyen-orient-israel-approuve-un-deploiement-pilote-de-la-force-internationale-chargee-de-securiser-gaza",
+   "date": "2026-11-30T02:14:52+01:00",
+   "summary": "Le ministère israélien des Affaires étrangères «a décidé d'autoriser un premier déploiement pilote de l'ISF», destinée à contribuer au maintien de l'ordre dans le cadre de l'accord de cessez-le-feu d'octobre 2025. Cette annonce intervient alors que des tractations sont toujours…",
+   "source": "Le Temps",
+   "section": "romandie"
+  },
+  {
+   "title": "L'épidémie d'Ebola a fait plus de 6000 morts en six mois en République démocratique du Congo",
+   "link": "https://www.rts.ch/info/monde/2026/article/ebola-en-rdc-plus-de-6-000-morts-recenses-en-6-mois-29432508.html?rts_source=rss_t",
+   "date": "2026-11-30T02:13:53+00:00",
+   "summary": "La République démocratique du Congo (RDC) a franchit dimanche le cap symbolique des 6000 morts liés à l'épidémie d'Ebola sur plus de 12'000 cas confirmés, un peu plus de six mois après sa déclaration mi-mai. Mais le bilan réel de cette épidémie pourrait cependant être bien…",
+   "source": "RTS Info",
+   "section": "romandie"
+  },
+  {
+   "title": "En route pour l’un des hauts plateaux les plus impressionnants de Suisse",
+   "link": "https://www.letemps.ch/suisse/en-route-pour-l-un-des-hauts-plateaux-les-plus-impressionnants-de-suisse",
+   "date": "2026-11-30T01:00:04+01:00",
+   "summary": "Un plateau qui a failli disparaître sous l’eau, une langue qui fait toujours partie du quotidien, et des hôtes qui entretiennent les traditions tout en développant de nouvelles idées. Une balade à travers la Surselva Pour atteindre la Greina, il faut être un bon marcheur. Aucune…",
+   "source": "Le Temps",
+   "section": "romandie"
+  },
+  {
+   "title": "En Espagne, la droite remporte les législatives et devrait décrocher la majorité absolue du parlement avec l’extrême droite",
+   "link": "https://www.letemps.ch/monde/en-espagne-la-droite-arrive-pour-l-instant-en-tete-des-legislatives",
+   "date": "2026-11-29T22:09:27+01:00",
+   "summary": "Les Espagnols élisent leurs députés ce dimanche. Selon les résultats des trois quarts des bulletins, le Parti populaire devance les socialistes de Pedro Sanchez et devrait prendre le pouvoir du Congrès avec le soutien de Vox La droite conservatrice a remporté les législatives…",
+   "source": "Le Temps",
+   "section": "romandie"
+  },
+  {
+   "title": "La cosmétique, c’est toute une histoire: le rouge à lèvres, un produit sur toutes les bouches",
+   "link": "https://www.letemps.ch/societe/la-cosmetique-c-est-toute-une-histoire-le-rouge-a-levres-un-produit-sur-toutes-les-bouches",
+   "date": "2026-11-29T22:05:48+01:00",
+   "summary": "Considéré comme la preuve d’une appartenance à l’élite, une marque de débauche ou un symbole glamour, le rouge à lèvres s’est surtout imposé comme un emblème sociétal majeur, qui a accompagné les luttes pour l’émancipation féminine La coquetterie remonterait-elle à l’âge du…",
+   "source": "Le Temps",
+   "section": "romandie"
+  },
   {
    "title": "Le coup de pouce de Christine Lagarde à la France",
    "link": "https://www.letemps.ch/economie/finance/le-coup-de-pouce-de-christine-lagarde-a-la-france",
@@ -32,6 +88,14 @@
    "date": "2026-11-29T21:07:50+01:00",
    "summary": "Les Etats-Unis portent le secteur du luxe, ce n’est pas une découverte. Mais qu’est-ce qui fait la singularité de ce débouché essentiel? L’experte de Deloitte livre son analyse. Et force est de constater que le consommateur américain a le profil idéal Le secteur du luxe commence…",
    "source": "Le Temps",
+   "section": "romandie"
+  },
+  {
+   "title": "La droite remporte les législatives en Espagne et obtient la majorité absolue avec l'extrême droite",
+   "link": "https://www.rts.ch/info/monde/2026/article/espagne-ouverture-des-bureaux-de-vote-pour-les-legislatives-29431518.html?rts_source=rss_t",
+   "date": "2026-11-29T20:57:00+00:00",
+   "summary": "Le Parti populaire d'Alberto Nuñez Feijoo (droite) a remporté les législatives anticipées en Espagne, devançant le Parti socialiste de Pedro Sanchez. Il atteint même la majorité absolue au Congrès des députés grâce à l'apport de l'extrême droite.",
+   "source": "RTS Info",
    "section": "romandie"
   },
   {
@@ -187,35 +251,11 @@
    "section": "romandie"
   },
   {
-   "title": "Pour moins de 4000 voix, les Valaisans refusent un salaire minimum à 22 francs de l’heure",
-   "link": "https://www.letemps.ch/suisse/valais/pour-moins-de-4000-voix-les-valaisans-refusent-un-salaire-minimum-a-22-francs-de-l-heure",
-   "date": "2026-11-29T16:43:06+01:00",
-   "summary": "En Valais, seuls 51,7% des votants ont refusé un salaire minimum cantonal. Beaucoup imaginaient des résultats moins serrés. Tout le monde convient que le pouvoir d’achat reste une préoccupation essentielle de la population Pour Blaise Carron, député socialiste et secrétaire…",
-   "source": "Le Temps",
-   "section": "romandie"
-  },
-  {
    "title": "Droite et gauche divergent sur les solutions pour financer la 13e rente AVS",
    "link": "https://www.rts.ch/info/suisse/2026/article/13e-rente-avs-droite-et-gauche-s-opposent-sur-le-financement-29431848.html?rts_source=rss_t",
    "date": "2026-11-29T16:39:18+00:00",
    "summary": "Après le non à la hausse de la TVA pour financer la 13e rente AVS, droite et gauche divergent du tout au tout sur les solutions. Pour la conseillère fédérale Elisabeth Baume-Schneider, il faudra \"mettre toutes les options sur la table\".",
    "source": "RTS Info",
-   "section": "romandie"
-  },
-  {
-   "title": "Financement de la 13e rente: repartir à zéro avec pragmatisme et cohérence",
-   "link": "https://www.letemps.ch/opinions/editoriaux/financement-de-la-13e-rente-repartir-a-zero-avec-pragmatisme-et-coherence",
-   "date": "2026-11-29T16:37:20+01:00",
-   "summary": "ÉDITORIAL. La question du pouvoir d’achat a joué un rôle clé dans le rejet d’une hausse de la TVA pour financer la 13e rente de l’AVS. Tout doit être repris depuis le début sans tabou A la fin de cette année, 2,6 millions de retraités recevront une 13e rente. Pour eux, c’est un…",
-   "source": "Le Temps",
-   "section": "romandie"
-  },
-  {
-   "title": "Entre neutralité et partenariat, la Suisse à l’heure des choix",
-   "link": "https://www.letemps.ch/suisse/entre-neutralite-et-partenariat-la-suisse-a-l-heure-des-choix",
-   "date": "2026-11-29T16:26:44+01:00",
-   "summary": "COMMENTAIRE. En approuvant l’assouplissement de la loi sur le matériel de guerre, la Suisse adresse un signal à ses partenaires. Mais entre les attentes de ses alliés, sa tradition de neutralité et les difficultés à financer sa propre défense, le pays peine toujours à définir sa…",
-   "source": "Le Temps",
    "section": "romandie"
   },
   {
@@ -243,14 +283,6 @@
    "section": "romandie"
   },
   {
-   "title": "Les urnes ferment en Espagne alors qu'un sondage donne la victoire aux partis de droite",
-   "link": "https://www.rts.ch/info/monde/2026/article/espagne-ouverture-des-bureaux-de-vote-pour-les-legislatives-29431518.html?rts_source=rss_t",
-   "date": "2026-11-29T16:06:00+00:00",
-   "summary": "Le Parti Populaire (droite) est donné en tête des législatives en Espagne par les sondages en sortie d'urne, quelques minutes après la fermeture des bureaux de vote à 20 heures dans toute l'Espagne, sauf aux Canaries où ils fermeront une heure plus tard en raison du décalage…",
-   "source": "RTS Info",
-   "section": "romandie"
-  },
-  {
    "title": "La gauche ravit un siège à la droite au Conseil d'Etat fribourgeois, le sortant UDC Philippe Demierre écarté",
    "link": "https://www.rts.ch/info/regions/fribourg/2026/minute-par-minute/29430905.html?rts_source=rss_t",
    "date": "2026-11-29T15:50:00+00:00",
@@ -264,14 +296,6 @@
    "date": "2026-11-29T15:44:45+00:00",
    "summary": "La Ville de Bienne peut augmenter ses impôts: les électrices et électeurs ont approuvé dimanche le budget 2027 à une courte majorité de 61 voix. Celui de la Ville de Berne a également passé la rampe.",
    "source": "RTS Info",
-   "section": "romandie"
-  },
-  {
-   "title": "Mariage, impôts et scène de ménage chez les partis bourgeois",
-   "link": "https://www.letemps.ch/suisse/mariage-impots-et-scene-de-menage-chez-les-partis-bourgeois",
-   "date": "2026-11-29T15:44:10+01:00",
-   "summary": "COMMENTAIRE. Huit mois après avoir perdu la bataille de l’imposition individuelle, les centristes essuient un nouveau revers cuisant avec leur initiative. Leur stratégie jusqu’au-boutiste révèle une rivalité stérile avec leur allié naturel, le PLR, au moment où les grands…",
-   "source": "Le Temps",
    "section": "romandie"
   },
   {
@@ -296,22 +320,6 @@
    "date": "2026-11-29T15:41:44+00:00",
    "summary": "La Suisse pourra plus facilement exporter et réexporter son matériel de guerre. Le peuple a accepté dimanche d'assouplir la loi correspondante par 54,3% des voix, selon les résultats définitifs. La gauche, le PEV et des ONG avaient lancé un référendum.",
    "source": "RTS Info",
-   "section": "romandie"
-  },
-  {
-   "title": "Au Championnat du monde d’échecs à Genève, «des matchs nuls ne signifient pas qu’il ne se passe rien»",
-   "link": "https://www.letemps.ch/sport/au-championnat-du-monde-d-echec-a-geneve-des-matchs-nuls-ne-signifient-pas-qu-il-ne-se-passe-rien",
-   "date": "2026-11-29T15:36:40+01:00",
-   "summary": "Après quatre parties sans vainqueur, l’Ouzbek Javokir Sindarov a fait plier l’Indien Gukesh D dimanche à la Fondation Martin Bodmer. Mené 2-3, le tenant du titre est sous pression. Ce qui devrait ouvrir le jeu, estime le grand maître international suisse Yannick Pelletier Cette…",
-   "source": "Le Temps",
-   "section": "romandie"
-  },
-  {
-   "title": "En Suisse romande, la Réforme protestante a 500 ans",
-   "link": "https://www.letemps.ch/opinions/en-suisse-romande-la-reforme-protestante-a-500-ans",
-   "date": "2026-11-29T15:18:48+01:00",
-   "summary": "OPINION. Il y aura 500 ans ce 30 novembre, Guillaume Farel prêchait pour la première fois à Aigle, ce qui fait de lui le premier réformateur de la Suisse romande, et un trait d’union avec la Réforme suisse allemande. Une date, rappelée par Olivier Bauer, professeur à l’Institut…",
-   "source": "Le Temps",
    "section": "romandie"
   },
   {
@@ -471,14 +479,6 @@
    "link": "https://www.rts.ch/info/culture/musiques/2026/article/tataki-awards-2026-wito-sacre-revelation-de-l-annee-29429805.html?rts_source=rss_t",
    "date": "2026-11-29T08:11:53+00:00",
    "summary": "Le rappeur genevois Wito a remporté le prix de la révélation de l'année lors de la 8e édition des Tataki Awards, organisée samedi soir par la RTS à Genève. Il bénéficiera d'un accompagnement pour la réalisation d'un projet artistique et d'une place dans le festival gratuit du…",
-   "source": "RTS Info",
-   "section": "romandie"
-  },
-  {
-   "title": "Entre 10 et 12 millions de femmes sont menacées par les coupes dans l’aide internationale",
-   "link": "https://www.rts.ch/info/monde/2026/article/aide-humanitaire-12-millions-de-femmes-menacees-par-les-coupes-29425928.html?rts_source=rss_t",
-   "date": "2026-11-29T08:02:47+00:00",
-   "summary": "Les femmes et les filles sont les premières touchées par les restrictions budgétaires dans l’aide humanitaire. Ces coupes menacent durablement l’accès aux soins de santé reproductive et pourraient avoir des conséquences sur plusieurs générations.",
    "source": "RTS Info",
    "section": "romandie"
   },
@@ -665,54 +665,6 @@
    "summary": "Chaque jour, en quelques minutes, un résumé de l’actualité culturelle. Rapide, facile, accessible. **📺 Pour découvrir et vous abonner à notre chaine YouTube \"Grands Formats\" (interviews, enquêtes, reportages) : https://hugodecrypte.com/gfpodcast** **💼 Pour trouver un stage, alternance ou CDD/CDI : https://hugodecrypte.com/jobboardpodcast** **🗞️ L'essentiel de l'actualité, gratuitement, par email : https://hugodecrypte.com/kesselpodcast** Et pour suivre l'actualité sur Instagram : ** https://hugodecrypte.com/instapodcast** DES LIENS POUR EN SAVOIR PLUS La comtesse de Montecristo : Midi Libre , Le Parisien , Diverto , Euronews , Charte IA TF1 , Le Figaro TV CNews RSF : Le Figaro , Franceinfo Gentle Mates : L’Equipe , Gentlemates Cédric Klapisch : Le Monde , BFMTV Andy Taylor : Libération , Le Monde Écriture : Eden Ayach Incarnation : Eden Ayach Hébergé par Acast. Visitez acast.com/privacy pour plus d'informations.",
    "source": "HugoDécrypte (podcast)",
    "section": "international"
-  },
-  {
-   "title": "WhatsApp va vous permettre d’acheter un forfait mobile pour vos vacances à l’étranger",
-   "link": "https://siecledigital.fr/2026/11/27/whatsapp-va-vous-permettre-dacheter-un-forfait-mobile-pour-vos-vacances-a-letranger/",
-   "date": "2026-11-27T11:15:38+00:00",
-   "summary": "Meta vous permettra de souscrire à un forfait mobile pour vos voyages à l’étranger via WhatsApp. Vous pourrez prochainement acheter des eSIM de voyage directement dans la messagerie. Une nouvelle fonctionnalité bientôt disponible sur WhatsApp Depuis quelques jours, le service de…",
-   "source": "Siècle Digital",
-   "section": "com-france"
-  },
-  {
-   "title": "Le géant des logiciels SAP pourrait supprimer 10 000 postes pour accélérer son virage vers l’IA",
-   "link": "https://siecledigital.fr/2026/11/27/le-geant-des-logiciels-sap-pourrait-supprimer-10-000-postes-pour-accelerer-son-virage-vers-lia/",
-   "date": "2026-11-27T11:13:07+00:00",
-   "summary": "Le géant allemand des logiciels SAP pourrait mettre en place un plan de restructuration qui conduirait à la suppression de près de 10 000 postes. Un moyen pour le groupe de concentrer son développement autour de l’IA. Le groupe SAP envisage un important plan de restructuration…",
-   "source": "Siècle Digital",
-   "section": "com-france"
-  },
-  {
-   "title": "X rattrape son retard sur Instagram et TikTok en lançant son premier contrôle parental",
-   "link": "https://siecledigital.fr/2026/11/27/x-rattrape-son-retard-sur-instagram-et-tiktok-en-lancant-son-premier-controle-parental/",
-   "date": "2026-11-27T11:10:01+00:00",
-   "summary": "Le temps passé sur les réseaux sociaux devient problématique pour de nombreux adolescents. Il suffit de se promener pour constater qu’ils sont nombreux à avoir la tête baissée et les yeux fixés sur leur écran. Même certains commerces déploient des pancartes pour inciter les…",
-   "source": "Siècle Digital",
-   "section": "com-france"
-  },
-  {
-   "title": "La CIA victime d’une cyberattaque, on sait comment les pirates auraient réussi à infiltrer ses systèmes",
-   "link": "https://siecledigital.fr/2026/11/27/la-cia-victime-dune-cyberattaque-on-sait-comment-les-pirates-auraient-reussi-a-infiltrer-ses-systemes/",
-   "date": "2026-11-27T11:02:59+00:00",
-   "summary": "La CIA a récemment été victime d’une cyberattaque. Des pirates sont parvenus à entrer dans ses systèmes. D’après les dernières informations, aucune donnée classifiée n’aurait été exposée. La CIA victime à son tour d’une cyberattaque Alors que les cyberattaques se multiplient à…",
-   "source": "Siècle Digital",
-   "section": "com-france"
-  },
-  {
-   "title": "La reconnaissance faciale pourrait bientôt être testée dans les transports parisiens",
-   "link": "https://siecledigital.fr/2026/11/27/la-reconnaissance-faciale-pourrait-bientot-etre-testee-dans-les-transports-parisiens/",
-   "date": "2026-11-27T10:58:54+00:00",
-   "summary": "Valérie Pécresse, la présidente LR de la région Île-de-France et d’Île-de-France Mobilités, veut expérimenter la reconnaissance faciale dans les transports. L’objectif d’une telle mesure est notamment de repérer les multirécidivistes qui font l’objet d’une interdiction…",
-   "source": "Siècle Digital",
-   "section": "com-france"
-  },
-  {
-   "title": "Etude : les réseaux sociaux sont devenus la première porte d’entrée vers la culture pour les jeunes",
-   "link": "https://siecledigital.fr/2026/11/27/etude-les-reseaux-sociaux-sont-devenus-la-premiere-porte-dentree-vers-la-culture-pour-les-jeunes/",
-   "date": "2026-11-27T10:58:22+00:00",
-   "summary": "Il suffit de naviguer sur TikTok ou Snapchat pour découvrir des contenus quelque peu déconcertants. Les chats qui rigolent et dansent ont envahi les fils d’actualité, alors il n’est pas surprenant de se demander si ces contenus peuvent réduire l’accès à la culture. En réalité,…",
-   "source": "Siècle Digital",
-   "section": "com-france"
   },
   {
    "title": "Claude : les serveurs MCP peuvent maintenant livrer des skills et gérer des tâches longues",
