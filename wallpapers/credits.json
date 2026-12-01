@@ -1,46 +1,46 @@
 {
- "date": "2026-11-30",
+ "date": "2026-12-01",
  "source": "Picsum / Unsplash",
  "photos": [
   {
    "file": "wp-1.jpg",
-   "author": "Topich",
-   "url": "https://unsplash.com/photos/czfUy4ZKuJ0"
+   "author": "Dominik Martin",
+   "url": "https://unsplash.com/photos/JYFmYif4n70"
   },
   {
    "file": "wp-2.jpg",
-   "author": "Lacey Raper",
-   "url": "https://unsplash.com/photos/ey1Obz7I2fw"
+   "author": "Martin Wessely",
+   "url": "https://unsplash.com/photos/GDvSktiPIQQ"
   },
   {
    "file": "wp-3.jpg",
-   "author": "Paul Jarvis",
-   "url": "https://unsplash.com/photos/9702xTENR-M"
+   "author": "Aleksandar Vacić",
+   "url": "https://unsplash.com/photos/nAZOGbSWK9o"
   },
   {
    "file": "wp-4.jpg",
-   "author": "POR7O",
-   "url": "https://unsplash.com/photos/mS1pAG_bi5Y"
+   "author": "Alejandro Escamilla",
+   "url": "https://unsplash.com/photos/ABDTiLqDhJA"
   },
   {
    "file": "wp-5.jpg",
-   "author": "Charlie Foster",
-   "url": "https://unsplash.com/photos/Osl4I3IS9Cw"
+   "author": "Brownie",
+   "url": "https://unsplash.com/photos/BSZ3nEZlJ3c"
   },
   {
    "file": "wp-6.jpg",
-   "author": "Alejandro Escamilla",
-   "url": "https://unsplash.com/photos/yC-Yzbqy7PY"
+   "author": "Ryan Jacques",
+   "url": "https://unsplash.com/photos/ywiAen4L4qA"
   },
   {
    "file": "wp-7.jpg",
-   "author": "Luke Chesser",
-   "url": "https://unsplash.com/photos/1uxV8fAfhVM"
+   "author": "Pawel Kadysz",
+   "url": "https://unsplash.com/photos/CuFYW1c97w8"
   },
   {
    "file": "wp-8.jpg",
-   "author": "Marco sama",
-   "url": "https://unsplash.com/photos/4Ww2bI-O3z0"
+   "author": "Bonnie Meisels",
+   "url": "https://unsplash.com/photos/Y5uyOoct2pg"
   }
  ]
 }
