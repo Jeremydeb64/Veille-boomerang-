@@ -1,13 +1,77 @@
 {
- "generated_at": "2026-12-04T19:54:30.618985+00:00",
+ "generated_at": "2026-12-05T02:40:24.222855+00:00",
  "window_hours": 72,
  "articles": [
+  {
+   "title": "Le géant Nvidia reconnaît des \"faiblesses importantes\" dans ses procédures internes",
+   "link": "https://www.rts.ch/info/monde/2026/article/nvidia-reconnait-des-faiblesses-importantes-en-interne-29438137.html?rts_source=rss_t",
+   "date": "2026-12-05T02:30:57+00:00",
+   "summary": "Le géant américain des semi-conducteurs Nvidia a dit avoir \"identifié des faiblesses importantes\" dans ses procédures de contrôle financier, dans le cadre de l'enquête interne sur le scandale de contrebande vers la Chine.",
+   "source": "RTS Info",
+   "section": "romandie"
+  },
+  {
+   "title": "\"Grossière tentative de désinformation\" de la part de Moscou dénoncée par Paris et Londres",
+   "link": "https://www.rts.ch/info/monde/2026/article/moscou-paris-et-londres-denoncent-une-desinformation-29438071.html?rts_source=rss_t",
+   "date": "2026-12-04T21:49:45+00:00",
+   "summary": "La France et le Royaume-Uni ont dénoncé vendredi une \"manœuvre\" du Kremlin contre les \"efforts de paix\" sur l'Ukraine et une \"grossière tentative de désinformation\" après la publication d'une transcription de prétendus échanges entre le président français et le Premier ministre…",
+   "source": "RTS Info",
+   "section": "romandie"
+  },
+  {
+   "title": "Vainqueur de la descente de Beaver Creek, Marco Odermatt rappelle qui est le patron",
+   "link": "https://www.letemps.ch/sport/ski-snowboard/vainqueur-de-la-descente-de-beaver-creek-marco-odermatt-rappelle-qui-est-le-patron",
+   "date": "2026-12-04T21:47:57+01:00",
+   "summary": "Le Nidwaldien de 29 ans s'est imposé vendredi dans la station du Colorado lors de la première épreuve de vitesse de la saison, déclassant largement ceux qui pouvaient l'inquiéter. Sa mue en descendeur paraît achevée Troisième du slalom géant de Sölden. Huitième de celui de…",
+   "source": "Le Temps",
+   "section": "romandie"
+  },
+  {
+   "title": "John Bolton, ex-proche de Donald Trump, condamné à six mois de prison pour rétention de documents classifiés",
+   "link": "https://www.rts.ch/info/monde/2026/article/john-bolton-condamne-a-6-mois-de-prison-aux-etats-unis-29438065.html?rts_source=rss_t",
+   "date": "2026-12-04T21:33:40+00:00",
+   "summary": "L'ex-conseiller à la sécurité nationale de Donald Trump John Bolton, devenu l'un de ses plus virulents détracteurs, a été condamné vendredi à six mois de prison ferme pour rétention de documents relevant de la défense nationale. C'est la première condamnation d'une personnalité…",
+   "source": "RTS Info",
+   "section": "romandie"
+  },
+  {
+   "title": "Onze ans après sa suspension, Michel Platini réclame 50 millions d'euros à la FIFA devant le tribunal de Marseille",
+   "link": "https://www.letemps.ch/sport/football/onze-ans-apres-sa-suspension-michel-platini-reclame-50-millions-d-euros-a-la-fifa-devant-le-tribunal-de-marseille",
+   "date": "2026-12-04T21:11:21+01:00",
+   "summary": "Acquitté définitivement en Suisse en août 2025, l'ancien patron de l'UEFA veut faire payer à l'instance mondiale sa suspension de 2015 qui l'a empêché de briguer la présidence et a ouvert la voie à Gianni Infantino Michel Platini a assigné à comparaître mardi la FIFA au tribunal…",
+   "source": "Le Temps",
+   "section": "romandie"
+  },
+  {
+   "title": "Durant 48 heures, la Suisse a hébergé les déchirements du continent européen",
+   "link": "https://www.letemps.ch/monde/durant-48-heures-la-suisse-a-heberge-les-dechirements-du-continent-europeen",
+   "date": "2026-12-04T20:57:01+01:00",
+   "summary": "La conférence de l’OSCE de Lugano s’est soldée par un constat d’échec. A peine un tiers des Etats membres étaient représentés au niveau ministériel. Le désaccord sur la prochaine présidence persiste. Berne souligne pourtant les points positifs de sa présidence et poursuit les…",
+   "source": "Le Temps",
+   "section": "romandie"
+  },
   {
    "title": "Roche, Planzer, les TPG, Galaxus, Ochsner Sport… La Suisse est ravagée comme jamais par des vols de données massifs",
    "link": "https://www.letemps.ch/cyber/intelligence-artificielle/roche-planzer-les-tpg-galaxus-ochsner-sport-la-suisse-est-ravagee-comme-jamais-par-des-vols-de-donnees-massifs",
    "date": "2026-12-04T20:51:46+01:00",
    "summary": "Les cyberattaques se multiplient dans le pays, touchant de plus en plus de structures. Grâce, entre autres, à l’intelligence artificielle, les hackers deviennent plus efficaces, et les victimes peinent à se protéger. Les entreprises doivent se réorganiser de toute urgence…",
    "source": "Le Temps",
+   "section": "romandie"
+  },
+  {
+   "title": "Pourquoi les prix de l'électricité explosent en Europe",
+   "link": "https://www.rts.ch/info/economie/2026/article/prix-de-l-electricite-pourquoi-ils-explosent-en-europe-29437615.html?rts_source=rss_t",
+   "date": "2026-12-04T20:49:58+00:00",
+   "summary": "Les prix de l’électricité se sont envolés jeudi en Europe, atteignant des niveaux records en Allemagne. En Suisse, certains producteurs hydroélectriques profitent de cette flambée, mais le faible niveau des lacs de retenue suscite des inquiétudes pour la suite de l’hiver.",
+   "source": "RTS Info",
+   "section": "romandie"
+  },
+  {
+   "title": "Les câbles sous-marins de télécommunication, socle invisible de la mondialisation, sont-ils trop vulnérable?",
+   "link": "https://www.rts.ch/info/monde/2026/article/cables-sous-marins-99-du-trafic-internet-menace-de-sabotage-29437969.html?rts_source=rss_t",
+   "date": "2026-12-04T20:32:45+00:00",
+   "summary": "L'économie mondiale du 21e siècle est tributaire des réseaux de câbles sous-marins, par lesquels transitent 99% des données numériques. Pourtant, ces infrastructures sont particulièrement vulnérables, estime l'essayiste Marie Baléo dans un livre.",
+   "source": "RTS Info",
    "section": "romandie"
   },
   {
@@ -27,7 +91,7 @@
    "section": "romandie"
   },
   {
-   "title": "Douze ans de prison et internement thérapeutique pour l'\"agresseur de Grindr\" à Genève",
+   "title": "Douze ans de prison et placement thérapeutique pour l'\"agresseur de Grindr\" à Genève",
    "link": "https://www.rts.ch/info/regions/geneve/2026/article/geneve-12-ans-de-prison-pour-l-agresseur-de-grindr-29437979.html?rts_source=rss_t",
    "date": "2026-12-04T19:32:03+00:00",
    "summary": "L'homme de 23 ans jugé pour des violences sur des hommes piégés sur l'app de rencontres gay Grindr a été condamné vendredi à 12 ans de prison. La peine a toutefois été suspendue au profit d'une mesure thérapeutique au sein d'un établissement pour jeunes adultes.",
@@ -283,6 +347,14 @@
    "section": "romandie"
   },
   {
+   "title": "Former IAS DEI Head Sues, Alleging She Was Fired After Flagging Data on Black Employee Attrition",
+   "link": "https://www.adweek.com/media/former-ias-dei-head-sues-alleging-she-was-fired-after-flagging-data-on-black-employee-attrition/",
+   "date": "2026-12-04T16:18:28+00:00",
+   "summary": "A former IAS DEI and talent leader is suing the adtech company, alleging it ignored her warnings about anti-Black bias and fired her for raising them.",
+   "source": "Adweek",
+   "section": "international"
+  },
+  {
    "title": "Einblicke in die Welt der ETH Zürich: Am Kollegium in Brig entdecken Jugendliche die Vielfalt der Wissenschaft und erfahren mehr über mögliche Wege ins Studium.",
    "link": "https://canal9.ch/de/einblicke-in-die-welt-der-eth-zurich-am-kollegium-in-brig-entdecken-jugendliche-die-vielfalt-der-wissenschaft-und-erfahren-mehr-uber-mogliche-wege-ins-studium/",
    "date": "2026-12-04T16:15:47+00:00",
@@ -385,6 +457,14 @@
    "summary": "À l’instar de Google Docs, Microsoft s’apprête à lancer un tout nouveau système de sauvegarde automatique pour permettre aux utilisateurs de Word, Excel et PowerPoint de conserver leurs fichiers. Microsoft dévoile un nouveau système de sauvegarde Alors que Microsoft To Do…",
    "source": "Siècle Digital",
    "section": "com-france"
+  },
+  {
+   "title": "Week of Nov 23 Evening News Ratings: CBS Evening News Makes Gains Thanksgiving Week",
+   "link": "https://www.adweek.com/tvnewser/week-of-nov-23-2026-evening-news-ratings/",
+   "date": "2026-12-04T15:03:48+00:00",
+   "summary": "ABC World News Tonight was the only newscast to lose viewers for the week.",
+   "source": "Adweek",
+   "section": "international"
   },
   {
    "title": "Le Conseil fédéral remet son projet pour faciliter l'échange de données entre les polices cantonales",
@@ -491,36 +571,12 @@
    "section": "romandie"
   },
   {
-   "title": "Assurance maladie: la franchise minimale devrait être augmentée à 400 francs, une première depuis 2004",
-   "link": "https://www.letemps.ch/suisse/assurance-maladie-le-conseil-federal-veut-porter-la-franchise-minimale-a-400-francs-une-premiere-depuis-2004",
-   "date": "2026-12-04T12:32:33+01:00",
-   "summary": "Le gouvernement met en œuvre une motion UDC en proposant également un mécanisme d’indexation automatique. L’objectif est de renforcer la responsabilité individuelle face à des coûts de santé en hausse continue La franchise minimale dans l’assurance maladie devrait passer de 300…",
-   "source": "Le Temps",
-   "section": "romandie"
-  },
-  {
-   "title": "Avec son roman 'Bungalow', Antoine Philias fait du camping le théâtre d'un été bien réel",
-   "link": "https://www.rts.ch/info/culture/livres/2026/article/bungalow-d-antoine-philias-le-roman-d-un-ete-au-camping-29429880.html?rts_source=rss_t",
-   "date": "2026-12-04T12:26:50+00:00",
-   "summary": "Dans son quatrième roman intitulé 'Bungalow', l'écrivain français Antoine Philias suit les saisonniers et vacanciers d'un camping vendéen durant l'été 2024. Musique, histoires d’amour et rapports de classes composent ce portrait vivant d'un petit monde où les rencontres sont…",
-   "source": "RTS Info",
-   "section": "romandie"
-  },
-  {
    "title": "Auto-école en ligne : le modèle phygital en réponse au tout-numérique ?",
    "link": "https://siecledigital.fr/2026/12/04/auto-ecole-en-ligne-le-modele-phygital-en-reponse-au-tout-numerique/",
    "date": "2026-12-04T12:21:43+00:00",
    "summary": "Le permis de conduire représente un coût non négligeable qu’il est important de réduire, d’où l’intérêt de choisir le meilleur modèle. Si les plateformes 100 % numériques séduisent par leurs tarifs, environ 29 % moins chers en moyenne que les établissements traditionnels selon…",
    "source": "Siècle Digital",
    "section": "com-france"
-  },
-  {
-   "title": "Camille Luscher, traductrice: «On devrait s’initier au suisse-allemand dans les classes romandes»",
-   "link": "https://www.letemps.ch/culture/livres/camille-luscher-traductrice-on-devrait-s-initier-au-suisse-allemand-dans-les-classes-romandes",
-   "date": "2026-12-04T12:09:02+01:00",
-   "summary": "Traductrice d’Arno Camenisch, de Lukas Bärfuss, d’Eleonore Frey ou Max Frisch, Camille Luscher porte un regard acéré sur le compagnonnage entre Romands et Alémaniques et sur l’importance de la traduction pour penser le rapport à l’autre Traductrice littéraire de l’allemand au…",
-   "source": "Le Temps",
-   "section": "romandie"
   },
   {
    "title": "(Pop) L’IA comprend ce que vous dites sans que vous ayez a parlé grâce à ce casque… HugoDécrypte",
@@ -531,22 +587,6 @@
    "section": "international"
   },
   {
-   "title": "Négocier son salaire à l’embauche, un exercice toujours plus difficile",
-   "link": "https://www.letemps.ch/carrieres-et-formation/negocier-son-salaire-a-l-embauche-un-exercice-toujours-plus-difficile",
-   "date": "2026-12-04T11:58:33+01:00",
-   "summary": "CHRONIQUE. Il est bien loin le temps où, en changeant de travail, on escomptait une augmentation de rémunération substantielle, remarque notre chroniqueur, chasseur de têtes: nombre d’entreprises souhaitent toujours davantage réduire leur masse salariale Depuis quelques années,…",
-   "source": "Le Temps",
-   "section": "romandie"
-  },
-  {
-   "title": "Plus de 60 morts en Papouasie indonésienne, où des violences font rage depuis une semaine",
-   "link": "https://www.rts.ch/info/monde/2026/article/papouasie-indonesienne-plus-de-60-morts-dans-des-violences-29437330.html?rts_source=rss_t",
-   "date": "2026-12-04T11:36:58+00:00",
-   "summary": "Des violences liées aux aspirations indépendantistes de la Papouasie, province la plus orientale d'Indonésie, ont fait 62 morts et 69 blessés en une semaine, a indiqué vendredi la police nationale indonésienne.",
-   "source": "RTS Info",
-   "section": "romandie"
-  },
-  {
    "title": "ChatGPT Ads Hit a $3B Run Rate as OpenAI’s Growth Stalls",
    "link": "https://www.adweek.com/media/chatgpt-ads-hit-a-3b-run-rate-as-openais-growth-stalls/",
    "date": "2026-12-04T11:33:05+00:00",
@@ -555,35 +595,11 @@
    "section": "international"
   },
   {
-   "title": "Cinq personnes meurent dans un incendie sur un centre de recherche nucléaire en Russie",
-   "link": "https://www.rts.ch/info/monde/2026/article/russie-un-incendie-sur-un-site-nucleaire-fait-5-morts-29437431.html?rts_source=rss_t",
-   "date": "2026-12-04T11:08:31+00:00",
-   "summary": "Un incendie survenu jeudi soir sur le site nucléaire russe emblématique d'Arzamas, à 400 km à l'est de Moscou, a fait cinq morts parmi le personnel, selon les secours. Le groupe nucléaire Rosatom a évoqué un incident ne présentant selon lui \"aucune menace\" pour la population ou…",
-   "source": "RTS Info",
-   "section": "romandie"
-  },
-  {
    "title": "«Schweizer Köpfe des Jahres» geben Comeback",
    "link": "https://www.persoenlich.com/medien/schweizer-kopfe-des-jahres-geben-comeback",
    "date": "2026-12-04T10:35:00+01:00",
    "summary": "Die Reihe kommt nach rund 18 Jahren zurück. 50 Persönlichkeiten aus Wirtschaft, Politik, Sport, Gesellschaft und Kultur werden porträtiert.",
    "source": "watson.ch",
-   "section": "romandie"
-  },
-  {
-   "title": "\"A Fribourg, on fait la Saint-Nicolas, on ne va pas simplement la voir\"",
-   "link": "https://www.rts.ch/info/societe/2026/article/saint-nicolas-a-fribourg-pourquoi-la-fete-seduit-toujours-29437167.html?rts_source=rss_t",
-   "date": "2026-12-04T10:28:20+00:00",
-   "summary": "Samedi, 30'000 personnes sont attendues à Fribourg autour de la cathédrale St-Nicolas pour célébrer le saint patron. A l'heure des grands shows et des mondes virtuels, cette fête populaire séduit toujours, sans doute car elle a su évoluer avec son temps, comme la Fête des…",
-   "source": "RTS Info",
-   "section": "romandie"
-  },
-  {
-   "title": "Le krump, cette danse viscérale qui transforme violence et colère en art chorégraphique",
-   "link": "https://www.rts.ch/info/culture/spectacles/2026/article/krump-cette-danse-urbaine-qui-transforme-la-violence-en-art-29436270.html?rts_source=rss_t",
-   "date": "2026-12-04T10:26:42+00:00",
-   "summary": "Au festival Les Urbaines à Lausanne, l'artiste, chorégraphe et performeuse Chance Sayela dévoile les 5 et 6 décembre sa création, 'Une âme pour deux'. Un spectacle mêlant cinéma, théâtre et danse, qui puise une grande partie de sa force dans une discipline urbaine spectaculaire…",
-   "source": "RTS Info",
    "section": "romandie"
   },
   {
@@ -899,27 +915,11 @@
    "section": "com-france"
   },
   {
-   "title": "Forget B2B: AI Marketing Startups Are Building for B2A",
-   "link": "https://www.adweek.com/media/forget-b2b-ai-marketing-startups-are-building-for-b2a/",
-   "date": "2026-12-03T12:08:49+00:00",
-   "summary": "Over two days in San Francisco, AI marketing startups made their case that the future belongs to brands that can talk to agents, agencies that bring judgment, and anyone who owns the context.",
-   "source": "Adweek",
-   "section": "international"
-  },
-  {
    "title": "(Pop) Le Wrapped 2026 de Spotify a débarqué… HugoDécrypte",
    "link": "https://shows.acast.com/les-actus-du-jour-hugo-decrypte/episodes/pop-le-wrapped-2026-de-spotify-a-debarque-hugodecrypte",
    "date": "2026-12-03T12:00:00+00:00",
    "summary": "Chaque jour, en quelques minutes, un résumé de l’actualité culturelle. Rapide, facile, accessible. **📺 Pour découvrir et vous abonner à notre chaine YouTube \"Grands Formats\" (interviews, enquêtes, reportages) : https://hugodecrypte.com/gfpodcast** **💼 Pour trouver un stage, alternance ou CDD/CDI : https://hugodecrypte.com/jobboardpodcast** **🗞️ L'essentiel de l'actualité, gratuitement, par email : https://hugodecrypte.com/kesselpodcast** Et pour suivre l'actualité sur Instagram : ** https://hugodecrypte.com/instapodcast** DES LIENS POUR EN SAVOIR PLUS WRAPPED SPOTIFY 2026 : Numerama , RTL , Spotify France , Deezer , Clubic SÉRIE HARRY POTTER : Premiere PATRIMOINE IMMATÉRIEL DE L’UNESCO : Le Monde NINHO : Le Parisien MOT DE L’ANNÉE : Le HuffPost Écriture : Roméo Duhar Incarnation : Samy Rabbata Hébergé par Acast. Visitez acast.com/privacy pour plus d'informations.",
    "source": "HugoDécrypte (podcast)",
-   "section": "international"
-  },
-  {
-   "title": "Why ‘Know Me, Show Me’ Is Thorne’s Brand Rule ft. Mary Beech",
-   "link": "https://www.adweek.com/brand-marketing/why-know-me-show-me-is-thornes-brand-rule-ft-mary-beech/",
-   "date": "2026-12-03T11:30:00+00:00",
-   "summary": "Stop spending good effort on mediocre things.",
-   "source": "Adweek",
    "section": "international"
   },
   {
