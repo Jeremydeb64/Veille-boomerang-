@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T19:30:37.574974+00:00",
+ "generated_at": "2026-12-06T01:15:07.533067+00:00",
  "window_hours": 72,
  "sources": [
   {
@@ -104,7 +104,7 @@
    "url": "https://digiday.com/feed/",
    "ok": true,
    "items_in_feed": 15,
-   "kept": 12
+   "kept": 11
   },
   {
    "name": "HugoDécrypte (podcast)",
