@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T00:40:00.470320+00:00",
+ "generated_at": "2026-12-07T08:58:16.623585+00:00",
  "window_hours": 72,
  "sources": [
   {
@@ -88,7 +88,7 @@
    "url": "https://www.abondance.com/feed",
    "ok": true,
    "items_in_feed": 20,
-   "kept": 2
+   "kept": 1
   },
   {
    "name": "Adweek",
@@ -96,7 +96,7 @@
    "url": "https://www.adweek.com/feed/",
    "ok": true,
    "items_in_feed": 10,
-   "kept": 7
+   "kept": 6
   },
   {
    "name": "Digiday",
@@ -104,7 +104,7 @@
    "url": "https://digiday.com/feed/",
    "ok": true,
    "items_in_feed": 15,
-   "kept": 4
+   "kept": 5
   },
   {
    "name": "HugoDécrypte (podcast)",
