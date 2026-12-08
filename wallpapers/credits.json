@@ -1,46 +1,46 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "source": "Picsum / Unsplash",
  "photos": [
   {
    "file": "wp-1.jpg",
-   "author": "Mario Calvo",
-   "url": "https://unsplash.com/photos/S_mEIfXRzIk"
+   "author": "Jon Phillips",
+   "url": "https://unsplash.com/photos/XsPM2CBTTpI"
   },
   {
    "file": "wp-2.jpg",
-   "author": "Zugr",
-   "url": "https://unsplash.com/photos/asrWX-lU3RE"
+   "author": "José Martín",
+   "url": "https://unsplash.com/photos/Gauk-pFdvKk"
   },
   {
    "file": "wp-3.jpg",
-   "author": "Tim de Groot",
-   "url": "https://unsplash.com/photos/M_eB1UjE0do"
+   "author": "Noel Lopez",
+   "url": "https://unsplash.com/photos/LbS_k_c3BYA"
   },
   {
    "file": "wp-4.jpg",
-   "author": "Gabriel Santiago",
-   "url": "https://unsplash.com/photos/pTgTMVxQE_k"
+   "author": "Mario Calvo",
+   "url": "https://unsplash.com/photos/YOT6kS8YtEA"
   },
   {
    "file": "wp-5.jpg",
-   "author": "Yuriy Khimanin",
-   "url": "https://unsplash.com/photos/o4H20aIIAt8"
+   "author": "Martyn Seddon",
+   "url": "https://unsplash.com/photos/7iB4OZDlRok"
   },
   {
    "file": "wp-6.jpg",
-   "author": "Hide Obara",
-   "url": "https://unsplash.com/photos/Qh6wsKk1HWg"
+   "author": "Alexander Shustov",
+   "url": "https://unsplash.com/photos/AHBiSKaENwc"
   },
   {
    "file": "wp-7.jpg",
-   "author": "Alex Talmon",
-   "url": "https://unsplash.com/photos/umq-jgTjr28"
+   "author": "Carli Jean",
+   "url": "https://unsplash.com/photos/Gk6YgzmrLgM"
   },
   {
    "file": "wp-8.jpg",
-   "author": "Levi Saunders",
-   "url": "https://unsplash.com/photos/1nz-KjRdg-s"
+   "author": "Sander Weeteling",
+   "url": "https://unsplash.com/photos/rlxZqmc6D_I"
   }
  ]
 }
