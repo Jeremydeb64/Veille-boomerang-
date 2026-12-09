@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T20:53:27.733182+00:00",
+ "generated_at": "2026-12-09T06:10:44.425006+00:00",
  "window_hours": 72,
  "sources": [
   {
@@ -7,7 +7,7 @@
    "section": "valais",
    "url": "https://www.google.ch/alerts/feeds/14496248055981864364/14909747585599268409",
    "ok": true,
-   "items_in_feed": 14,
+   "items_in_feed": 17,
    "kept": 0
   },
   {
@@ -104,7 +104,7 @@
    "url": "https://digiday.com/feed/",
    "ok": true,
    "items_in_feed": 15,
-   "kept": 8
+   "kept": 12
   },
   {
    "name": "HugoDécrypte (podcast)",
