@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T21:45:10.624649+00:00",
+ "generated_at": "2026-12-10T10:50:31.141698+00:00",
  "window_hours": 72,
  "sources": [
   {
@@ -24,7 +24,7 @@
    "url": "https://www.rts.ch/info/?format=rss/news",
    "ok": true,
    "items_in_feed": 25,
-   "kept": 24
+   "kept": 25
   },
   {
    "name": "RTS Sport",
