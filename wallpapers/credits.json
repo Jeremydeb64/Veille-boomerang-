@@ -1,46 +1,46 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "source": "Picsum / Unsplash",
  "photos": [
   {
    "file": "wp-1.jpg",
-   "author": "Sven Schlager",
-   "url": "https://unsplash.com/photos/xzjouTJASSA"
+   "author": "Martin Dörsch",
+   "url": "https://unsplash.com/photos/8ZgJyLGbC7Y"
   },
   {
    "file": "wp-2.jpg",
-   "author": "Michal Kubicek",
-   "url": "https://unsplash.com/photos/0AbVUUorULU"
+   "author": "Matthew Clark",
+   "url": "https://unsplash.com/photos/_IMinUHfUs0"
   },
   {
    "file": "wp-3.jpg",
-   "author": "Caleb George",
-   "url": "https://unsplash.com/photos/FmMivfgHCiM"
+   "author": "John Maravelakis",
+   "url": "https://unsplash.com/photos/Vosp2wlY3Bs"
   },
   {
    "file": "wp-4.jpg",
-   "author": "Zwaddi",
-   "url": "https://unsplash.com/photos/YvYBOSiBJE8"
+   "author": "Dorothy Lin",
+   "url": "https://unsplash.com/photos/OokBLPrkCNk"
   },
   {
    "file": "wp-5.jpg",
-   "author": "Jeff Sheldon",
-   "url": "https://unsplash.com/photos/o6Y9E-DdG6w"
+   "author": "Tirza van Dijk",
+   "url": "https://unsplash.com/photos/Tn4Su6l4j_s"
   },
   {
    "file": "wp-6.jpg",
-   "author": "Rob Potvin",
-   "url": "https://unsplash.com/photos/VLWy8LIdzsQ"
+   "author": "Paul Jarvis",
+   "url": "https://unsplash.com/photos/IQ1kOQTJrOQ"
   },
   {
    "file": "wp-7.jpg",
-   "author": "Anna Dziubinska",
-   "url": "https://unsplash.com/photos/mVhd5QVlDWw"
+   "author": "Sergey Zolkin",
+   "url": "https://unsplash.com/photos/E0Spm6XXn2Y"
   },
   {
    "file": "wp-8.jpg",
-   "author": "Jean Kleisz",
-   "url": "https://unsplash.com/photos/4yzPVohNuVI"
+   "author": "Dominik Martin",
+   "url": "https://unsplash.com/photos/vf29T22259I"
   }
  ]
 }
