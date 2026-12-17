@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T10:35:20.407644+00:00",
+ "generated_at": "2026-12-17T16:57:13.438796+00:00",
  "window_hours": 72,
  "sources": [
   {
@@ -64,7 +64,7 @@
    "url": "https://www.blogdumoderateur.com/feed/",
    "ok": true,
    "items_in_feed": 30,
-   "kept": 10
+   "kept": 12
   },
   {
    "name": "CB News",
@@ -111,8 +111,8 @@
    "section": "international",
    "url": "https://feeds.acast.com/public/shows/95497e34-ecc2-596a-b910-bb3342918621",
    "ok": true,
-   "items_in_feed": 2067,
-   "kept": 5
+   "items_in_feed": 2068,
+   "kept": 6
   }
  ]
 }
