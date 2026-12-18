@@ -1,46 +1,46 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "source": "Picsum / Unsplash",
  "photos": [
   {
    "file": "wp-1.jpg",
-   "author": "Sylwia Bartyzel",
-   "url": "https://unsplash.com/photos/1Cg7BQXp024"
+   "author": "Matteo Minelli",
+   "url": "https://unsplash.com/photos/hlnucYOsL-c"
   },
   {
    "file": "wp-2.jpg",
-   "author": "Daniel Robert",
-   "url": "https://unsplash.com/photos/MRxD-J9-4ps"
+   "author": "Fré Sonneveld",
+   "url": "https://unsplash.com/photos/1rZcfdsjoR4"
   },
   {
    "file": "wp-3.jpg",
-   "author": "Andre Koch",
-   "url": "https://unsplash.com/photos/oSf8ePoG9NU"
+   "author": "Vadim Sherbakov",
+   "url": "https://unsplash.com/photos/d6ebY-faOO0"
   },
   {
    "file": "wp-4.jpg",
-   "author": "Chris Brignola",
-   "url": "https://unsplash.com/photos/n7n-nkadHRM"
+   "author": "Pavel Voinov",
+   "url": "https://unsplash.com/photos/2f_CnEeZsVg"
   },
   {
    "file": "wp-5.jpg",
-   "author": "Linh Nguyen",
-   "url": "https://unsplash.com/photos/xjXz8GKXcTI"
+   "author": "Pawel Kadysz",
+   "url": "https://unsplash.com/photos/CuFYW1c97w8"
   },
   {
    "file": "wp-6.jpg",
-   "author": "Anders Jildén",
-   "url": "https://unsplash.com/photos/yb0Qs65aZmc"
+   "author": "Sonja Langford",
+   "url": "https://unsplash.com/photos/4xYgBTYC2-Q"
   },
   {
    "file": "wp-7.jpg",
-   "author": "Drew Patrick Miller",
-   "url": "https://unsplash.com/photos/_o6AAx9dl_Y"
+   "author": "Thomas Lefebvre",
+   "url": "https://unsplash.com/photos/aRXPJnXQ9lU"
   },
   {
    "file": "wp-8.jpg",
-   "author": "Kristian Karlsson",
-   "url": "https://unsplash.com/photos/3V6ZTpZS-ag"
+   "author": "Steven Spassov",
+   "url": "https://unsplash.com/photos/tVIqMgGlAG0"
   }
  ]
 }
