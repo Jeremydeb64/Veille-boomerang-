@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-19T08:38+00:00",
+ "updated": "2026-12-19T14:41+00:00",
  "villes": [
   {
    "ville": "Sierre",
-   "temp": 6,
-   "code": 61,
-   "ciel": "Pluie faible",
+   "temp": 7,
+   "code": 2,
+   "ciel": "Partiellement nuageux",
    "min": 2,
-   "max": 9
+   "max": 7
   },
   {
    "ville": "Lausanne",
    "temp": 8,
-   "code": 61,
-   "ciel": "Pluie faible",
-   "min": 6,
+   "code": 80,
+   "ciel": "Averses",
+   "min": 4,
    "max": 8
   }
  ]

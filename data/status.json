@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T08:38:21.030067+00:00",
+ "generated_at": "2026-12-19T14:41:21.186122+00:00",
  "window_hours": 72,
  "sources": [
   {
@@ -79,15 +79,14 @@
    "url": "https://siecledigital.fr/feed/",
    "ok": true,
    "items_in_feed": 20,
-   "kept": 13
+   "kept": 11
   },
   {
    "name": "Abondance",
    "section": "com-france",
    "url": "https://www.abondance.com/feed",
-   "ok": true,
-   "items_in_feed": 20,
-   "kept": 5
+   "ok": false,
+   "error": "URLError: <urlopen error timed out>"
   },
   {
    "name": "Adweek",
@@ -103,14 +102,14 @@
    "url": "https://digiday.com/feed/",
    "ok": true,
    "items_in_feed": 15,
-   "kept": 7
+   "kept": 6
   },
   {
    "name": "HugoDécrypte (podcast)",
    "section": "international",
    "url": "https://feeds.acast.com/public/shows/95497e34-ecc2-596a-b910-bb3342918621",
    "ok": true,
-   "items_in_feed": 2071,
+   "items_in_feed": 2072,
    "kept": 6
   }
  ]
