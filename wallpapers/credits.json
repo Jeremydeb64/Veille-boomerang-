@@ -1,46 +1,46 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "source": "Picsum / Unsplash",
  "photos": [
   {
    "file": "wp-1.jpg",
-   "author": "Matteo Minelli",
-   "url": "https://unsplash.com/photos/hlnucYOsL-c"
+   "author": "Sonja Langford",
+   "url": "https://unsplash.com/photos/L_F8jAsRWtU"
   },
   {
    "file": "wp-2.jpg",
-   "author": "Fré Sonneveld",
-   "url": "https://unsplash.com/photos/1rZcfdsjoR4"
+   "author": "Paul Jarvis",
+   "url": "https://unsplash.com/photos/NYDo21ssGao"
   },
   {
    "file": "wp-3.jpg",
-   "author": "Vadim Sherbakov",
-   "url": "https://unsplash.com/photos/d6ebY-faOO0"
+   "author": "Todd Quackenbush",
+   "url": "https://unsplash.com/photos/Nk5rSNq13sM"
   },
   {
    "file": "wp-4.jpg",
-   "author": "Pavel Voinov",
-   "url": "https://unsplash.com/photos/2f_CnEeZsVg"
+   "author": "Jon Toney",
+   "url": "https://unsplash.com/photos/xyDQNmT6vSs"
   },
   {
    "file": "wp-5.jpg",
-   "author": "Pawel Kadysz",
-   "url": "https://unsplash.com/photos/CuFYW1c97w8"
+   "author": "Drew Geraets",
+   "url": "https://unsplash.com/photos/NtrxaEdbMXU"
   },
   {
    "file": "wp-6.jpg",
-   "author": "Sonja Langford",
-   "url": "https://unsplash.com/photos/4xYgBTYC2-Q"
+   "author": "Michal Kubicek",
+   "url": "https://unsplash.com/photos/0AbVUUorULU"
   },
   {
    "file": "wp-7.jpg",
-   "author": "Thomas Lefebvre",
-   "url": "https://unsplash.com/photos/aRXPJnXQ9lU"
+   "author": "Sonja Langford",
+   "url": "https://unsplash.com/photos/RQHzRELE2Ss"
   },
   {
    "file": "wp-8.jpg",
-   "author": "Steven Spassov",
-   "url": "https://unsplash.com/photos/tVIqMgGlAG0"
+   "author": "Sunset Girl",
+   "url": "https://unsplash.com/photos/FjAD28N8-IQ"
   }
  ]
 }

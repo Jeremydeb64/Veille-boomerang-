@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T23:05:30.980017+00:00",
+ "generated_at": "2026-12-19T02:41:30.676429+00:00",
  "window_hours": 72,
  "sources": [
   {
@@ -54,9 +54,8 @@
    "name": "Cominmag",
    "section": "com-suisse",
    "url": "https://www.cominmag.ch/feed/",
-   "ok": true,
-   "items_in_feed": 20,
-   "kept": 16
+   "ok": false,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "Blog du Modérateur",
@@ -86,9 +85,8 @@
    "name": "Abondance",
    "section": "com-france",
    "url": "https://www.abondance.com/feed",
-   "ok": true,
-   "items_in_feed": 20,
-   "kept": 6
+   "ok": false,
+   "error": "URLError: <urlopen error timed out>"
   },
   {
    "name": "Adweek",
