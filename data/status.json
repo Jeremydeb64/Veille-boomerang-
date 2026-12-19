@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T14:41:21.186122+00:00",
+ "generated_at": "2026-12-19T18:51:46.153103+00:00",
  "window_hours": 72,
  "sources": [
   {
@@ -7,7 +7,7 @@
    "section": "valais",
    "url": "https://www.google.ch/alerts/feeds/14496248055981864364/14909747585599268409",
    "ok": true,
-   "items_in_feed": 20,
+   "items_in_feed": 18,
    "kept": 0
   },
   {
@@ -54,8 +54,9 @@
    "name": "Cominmag",
    "section": "com-suisse",
    "url": "https://www.cominmag.ch/feed/",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "ok": true,
+   "items_in_feed": 20,
+   "kept": 7
   },
   {
    "name": "Blog du Modérateur",
@@ -63,7 +64,7 @@
    "url": "https://www.blogdumoderateur.com/feed/",
    "ok": true,
    "items_in_feed": 30,
-   "kept": 7
+   "kept": 6
   },
   {
    "name": "CB News",
@@ -79,14 +80,15 @@
    "url": "https://siecledigital.fr/feed/",
    "ok": true,
    "items_in_feed": 20,
-   "kept": 11
+   "kept": 7
   },
   {
    "name": "Abondance",
    "section": "com-france",
    "url": "https://www.abondance.com/feed",
-   "ok": false,
-   "error": "URLError: <urlopen error timed out>"
+   "ok": true,
+   "items_in_feed": 20,
+   "kept": 4
   },
   {
    "name": "Adweek",
