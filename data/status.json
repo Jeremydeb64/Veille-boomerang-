@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T18:51:46.153103+00:00",
+ "generated_at": "2026-12-19T22:33:29.517727+00:00",
  "window_hours": 72,
  "sources": [
   {
@@ -7,7 +7,7 @@
    "section": "valais",
    "url": "https://www.google.ch/alerts/feeds/14496248055981864364/14909747585599268409",
    "ok": true,
-   "items_in_feed": 18,
+   "items_in_feed": 15,
    "kept": 0
   },
   {
@@ -88,7 +88,7 @@
    "url": "https://www.abondance.com/feed",
    "ok": true,
    "items_in_feed": 20,
-   "kept": 4
+   "kept": 3
   },
   {
    "name": "Adweek",
@@ -111,7 +111,7 @@
    "section": "international",
    "url": "https://feeds.acast.com/public/shows/95497e34-ecc2-596a-b910-bb3342918621",
    "ok": true,
-   "items_in_feed": 2072,
+   "items_in_feed": 2073,
    "kept": 6
   }
  ]
