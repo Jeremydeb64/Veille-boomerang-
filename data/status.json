@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T18:51:33.963561+00:00",
+ "generated_at": "2026-12-20T22:51:34.925195+00:00",
  "window_hours": 72,
  "sources": [
   {
@@ -72,7 +72,7 @@
    "url": "https://www.cbnews.fr/rss.xml",
    "ok": true,
    "items_in_feed": 10,
-   "kept": 10
+   "kept": 4
   },
   {
    "name": "Siècle Digital",
@@ -112,7 +112,7 @@
    "url": "https://feeds.acast.com/public/shows/95497e34-ecc2-596a-b910-bb3342918621",
    "ok": true,
    "items_in_feed": 2075,
-   "kept": 7
+   "kept": 6
   }
  ]
 }
