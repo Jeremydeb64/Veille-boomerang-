@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T01:27:07.982136+00:00",
+ "generated_at": "2026-12-20T07:06:27.878605+00:00",
  "window_hours": 72,
  "sources": [
   {
@@ -7,7 +7,7 @@
    "section": "valais",
    "url": "https://www.google.ch/alerts/feeds/14496248055981864364/14909747585599268409",
    "ok": true,
-   "items_in_feed": 14,
+   "items_in_feed": 12,
    "kept": 0
   },
   {
@@ -64,7 +64,7 @@
    "url": "https://www.blogdumoderateur.com/feed/",
    "ok": true,
    "items_in_feed": 30,
-   "kept": 6
+   "kept": 5
   },
   {
    "name": "CB News",
@@ -104,7 +104,7 @@
    "url": "https://digiday.com/feed/",
    "ok": true,
    "items_in_feed": 15,
-   "kept": 6
+   "kept": 3
   },
   {
    "name": "HugoDécrypte (podcast)",
