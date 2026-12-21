@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T02:41:13.436287+00:00",
+ "generated_at": "2026-12-21T09:42:58.251229+00:00",
  "window_hours": 72,
  "sources": [
   {
@@ -64,7 +64,7 @@
    "url": "https://www.blogdumoderateur.com/feed/",
    "ok": true,
    "items_in_feed": 30,
-   "kept": 3
+   "kept": 4
   },
   {
    "name": "CB News",
@@ -72,7 +72,7 @@
    "url": "https://www.cbnews.fr/rss.xml",
    "ok": true,
    "items_in_feed": 10,
-   "kept": 4
+   "kept": 0
   },
   {
    "name": "Siècle Digital",
@@ -96,7 +96,7 @@
    "url": "https://www.adweek.com/feed/",
    "ok": true,
    "items_in_feed": 10,
-   "kept": 10
+   "kept": 7
   },
   {
    "name": "Digiday",
@@ -104,7 +104,7 @@
    "url": "https://digiday.com/feed/",
    "ok": true,
    "items_in_feed": 15,
-   "kept": 3
+   "kept": 4
   },
   {
    "name": "HugoDécrypte (podcast)",
