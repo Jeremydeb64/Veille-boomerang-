@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T17:15:16.039668+00:00",
+ "generated_at": "2026-12-22T22:28:24.600807+00:00",
  "window_hours": 72,
  "sources": [
   {
@@ -54,9 +54,8 @@
    "name": "Cominmag",
    "section": "com-suisse",
    "url": "https://www.cominmag.ch/feed/",
-   "ok": true,
-   "items_in_feed": 20,
-   "kept": 9
+   "ok": false,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "Blog du Modérateur",
@@ -104,14 +103,14 @@
    "url": "https://digiday.com/feed/",
    "ok": true,
    "items_in_feed": 15,
-   "kept": 9
+   "kept": 11
   },
   {
    "name": "HugoDécrypte (podcast)",
    "section": "international",
    "url": "https://feeds.acast.com/public/shows/95497e34-ecc2-596a-b910-bb3342918621",
    "ok": true,
-   "items_in_feed": 2077,
+   "items_in_feed": 2078,
    "kept": 5
   }
  ]
