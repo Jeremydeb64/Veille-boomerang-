@@ -1,7 +1,399 @@
 {
- "generated_at": "2026-12-22T09:34:38.255275+00:00",
+ "generated_at": "2026-12-22T17:15:16.039668+00:00",
  "window_hours": 72,
  "articles": [
+  {
+   "title": "Face aux cyberattaques, la Banque centrale européenne recommande de garder de l'argent liquide chez soi en cas de panne bancaire",
+   "link": "https://www.letemps.ch/cyber/cybersecurite/face-aux-cyberattaques-la-banque-centrale-europeenne-recommande-de-garder-de-l-argent-liquide-chez-soi-en-cas-de-panne-bancaire",
+   "date": "2026-12-22T17:52:32+01:00",
+   "summary": "Les incidents informatiques signalés par les établissements financiers ont doublé en 2026 selon la BCE. Plusieurs banques ont été touchées ces dernières semaines Les cyberattaques vont-elles redonner un coup de fouet aux espèces, en perte de vitesse depuis plusieurs années? La…",
+   "source": "Le Temps",
+   "section": "romandie"
+  },
+  {
+   "title": "Zurich et ses pistes cyclables prioritaires: un projet ambitieux mais qui pédale dans la choucroute",
+   "link": "https://www.letemps.ch/suisse/suisse-alemanique/zurich-et-ses-pistes-cyclables-prioritaires-un-projet-ambitieux-mais-qui-pedale-dans-la-choucroute",
+   "date": "2026-12-22T17:34:59+01:00",
+   "summary": "La municipalité entend développer un réseau de 130 kilomètres de pistes cyclables dites prioritaires, protégées du trafic et suivant un itinéraire rapide et continu. Pour le moment, les oppositions en cascade ralentissent le projet, dont une partie doit être terminée pour 2031…",
+   "source": "Le Temps",
+   "section": "romandie"
+  },
+  {
+   "title": "A l’OMS, une quête de renouveau assombrie par les fraudes, les abus sexuels et les contrôles défaillants",
+   "link": "https://www.letemps.ch/monde/a-l-oms-une-quete-de-renouveau-assombrie-par-les-fraudes-les-abus-sexuels-et-les-controles-defaillants",
+   "date": "2026-12-22T17:32:59+01:00",
+   "summary": "A quelques semaines du vote des Etats membres, la course pour succéder au directeur général Tedros Adhanom Ghebreyesus se heurte aux scandales d’abus sexuels et de fraudes. Entre manque d’indépendance des contrôles et coupes budgétaires, l’enjeu est de taille Fin janvier à…",
+   "source": "Le Temps",
+   "section": "romandie"
+  },
+  {
+   "title": "Beat Rieder gibt seinen Rücktritt aus der nationalen Politik bekannt: Im nächsten Herbst stellt er sich nicht mehr zur Wahl in den Ständerat.",
+   "link": "https://canal9.ch/de/beat-rieder-gibt-seinen-rucktritt-aus-der-nationalen-politik-bekannt-im-nachsten-herbst-stellt-er-sich-nicht-mehr-zur-wahl-in-den-standerat/",
+   "date": "2026-12-22T17:06:26+00:00",
+   "summary": "Beat Rieder spricht im Interview über seinen Rücktrittsentscheid und die wichtigen Entscheide, die in der laufenden Legislatur noch anstehen. Ein Blick zurück auf die politische Karriere von Beat Rieder –",
+   "source": "Canal9",
+   "section": "valais"
+  },
+  {
+   "title": "Festtagsgespräch: Christian Bregy erhielt vor einigen Jahren die Diagnose Leukämie und erzählt uns seine Gesundheitsgeschichte",
+   "link": "https://canal9.ch/fr/festtagsgesprach-christian-bregy-erhielt-vor-einigen-jahren-die-diagnose-leukamie-und-erzahlt-uns-seine-gesundheitsgeschichte/",
+   "date": "2026-12-22T17:01:35+00:00",
+   "summary": "",
+   "source": "Canal9",
+   "section": "valais"
+  },
+  {
+   "title": "TAGESINFO vom 22.12.2026",
+   "link": "https://canal9.ch/de/tagesinfo-vom-22-12-2026/",
+   "date": "2026-12-22T16:58:01+00:00",
+   "summary": "ABSCHIED VON BUNDESBERN Beat Rieder macht seinen Rücktritt aus der nationalen Politik bekannt: Im nächsten Herbst stellt er sich nicht mehr zur Wahl für den Ständerat. STAATSANWALTSCHAFT ZIEHT BILANZ Fast",
+   "source": "Canal9",
+   "section": "valais"
+  },
+  {
+   "title": "Guy Parmelin remet les clés du Département fédéral de l'économie à Marco Chiesa",
+   "link": "https://www.rts.ch/info/suisse/2026/article/guy-parmelin-remet-les-cles-du-defr-a-marco-chiesa-29456959.html?rts_source=rss_t",
+   "date": "2026-12-22T16:45:39+00:00",
+   "summary": "Le président de la Confédération Guy Parmelin a remis mardi les clés du Département fédéral de l'économie, de la formation et de la recherche (DEFR) à son successeur, Marco Chiesa. A sa tête, le Tessinois ne souhaite pas tout chambouler.",
+   "source": "RTS Info",
+   "section": "romandie"
+  },
+  {
+   "title": "Les fatbikes débridés deviennent un casse-tête pour la sécurité routière en Suisse",
+   "link": "https://www.rts.ch/info/suisse/2026/article/fatbikes-debrides-le-casse-tete-de-la-securite-en-suisse-29456874.html?rts_source=rss_t",
+   "date": "2026-12-22T16:39:24+00:00",
+   "summary": "Avec leurs pneus XXL, les fatbikes commencent à séduire en Suisse. Mais certains modèles peuvent être débridés en quelques manipulations sur un téléphone et rouler bien au-delà des 25 km/h prévus, avec des freins et des équipements parfois inadaptés.",
+   "source": "RTS Info",
+   "section": "romandie"
+  },
+  {
+   "title": "SMX Paris 2027 : le pass 2 jours à 671,50 € HT jusqu’au 15 janvier",
+   "link": "https://www.abondance.com/20261222-3198745-smx-paris-2027-billetterie.html",
+   "date": "2026-12-22T16:39:23+00:00",
+   "summary": "Pour sa 16e édition, le SMX Paris annonce plus de 50 speakers français et internationaux et plus de 20 sessions SEO, SEA et social media, réparties en deux cycles de conférences en parallèle. Abondance est partenaire média de l'événement et vous fait profiter de 15 % de…",
+   "source": "Abondance",
+   "section": "com-france"
+  },
+  {
+   "title": "Six membres de l’équipe médicale de Diego Maradona condamnés pour sa mort",
+   "link": "https://www.rts.ch/info/monde/2026/article/mort-de-diego-maradona-six-soignants-condamnes-en-argentine-29456984.html?rts_source=rss_t",
+   "date": "2026-12-22T16:33:26+00:00",
+   "summary": "Des peines allant de dix ans de prison à trois ans avec sursis ont été prononcées mardi contre six professionnels de santé, tous reconnus coupables à l'issue du procès de la mort en 2020 de Diego Maradona, a annoncé mardi un tribunal de San Isidro, près de Buenos Aires.",
+   "source": "RTS Info",
+   "section": "romandie"
+  },
+  {
+   "title": "Un débat sur l’IA pour corriger les copies d’examen",
+   "link": "https://canal9.ch/fr/un-debat-sur-lia-pour-corriger-les-copies-dexamen/",
+   "date": "2026-12-22T16:31:50+00:00",
+   "summary": "L’intelligence artificielle peut-elle assister les enseignants dans la correction de copies d’examen ? Oui, selon l’école privée valaisanne Ardévaz. Depuis plusieurs mois, elle a mis en place un outil pour",
+   "source": "Canal9",
+   "section": "valais"
+  },
+  {
+   "title": "A l'Opéra de Lausanne, une 'Giuditta' de Franz Lehár au charme envoûtant ★★★★☆",
+   "link": "https://www.rts.ch/info/culture/musiques/2026/article/opera-de-lausanne-une-giuditta-de-lehar-au-charme-envoutant-29452507.html?rts_source=rss_t",
+   "date": "2026-12-22T16:25:11+00:00",
+   "summary": "L'Opéra de Lausanne propose jusqu'au 31 décembre 'Giuditta' de l'Autrichien Franz Lehár, opérette méconnue mêlant tragédie et éléments comiques. Pierre-André Weitz signe une mise en scène inventive, plaçant l'action au moment de la création de l'œuvre, dans les années 1930.",
+   "source": "RTS Info",
+   "section": "romandie"
+  },
+  {
+   "title": "Nouveau record: la France devrait emprunter 340 milliards d’euros en 2027",
+   "link": "https://www.letemps.ch/monde/france/nouveau-record-la-france-devrait-emprunter-340-milliards-d-euros-en-2027",
+   "date": "2026-12-22T16:15:52+01:00",
+   "summary": "Le recours aux marchés va à nouveau croître l'année prochaine pour la France, qui fait face à une hausse des taux auxquels elle emprunte, à 3,71% pour les émissions de titres à moyen et long terme La France devrait emprunter 340 milliards d’euros sur les marchés en 2027, sur…",
+   "source": "Le Temps",
+   "section": "romandie"
+  },
+  {
+   "title": "La panne informatique est résolue aux Hôpitaux universitaires de Genève",
+   "link": "https://www.rts.ch/info/regions/geneve/2026/article/hug-la-panne-informatique-est-en-grande-partie-resolue-29456341.html?rts_source=rss_t",
+   "date": "2026-12-22T16:06:00+00:00",
+   "summary": "Les Hôpitaux universitaires de Genève (HUG) ont retrouvé mardi un fonctionnement normal, au lendemain d'une panne informatique. Les systèmes informatiques essentiels, dont le dossier informatisé des patients, ont été progressivement rétablis.",
+   "source": "RTS Info",
+   "section": "romandie"
+  },
+  {
+   "title": "Retour sur 2026 avec Pierre-Alain Grichting",
+   "link": "https://canal9.ch/fr/retour-sur-2026-avec-pierre-alain-grichting/",
+   "date": "2026-12-22T16:01:34+00:00",
+   "summary": "Notre émission de décodage économique revient sur ses meilleurs moments du second semestre 2026. En compagnie de Pierre-Alain Grichting, président du Conseil d’administration de la Banque cantonale du Valais. Au",
+   "source": "Canal9",
+   "section": "valais"
+  },
+  {
+   "title": "Gilles Lellouche est Jean «Moulin» dans un saisissant film de résistance sur les traces de Melville",
+   "link": "https://www.letemps.ch/culture/ecrans/gilles-lellouche-est-jean-moulin-dans-un-saisissant-film-de-resistance-sur-les-traces-de-melville",
+   "date": "2026-12-22T15:34:57+01:00",
+   "summary": "L’évocation par László Nemes des derniers jours du chef de la Résistance française Jean Moulin a donné un film aussi admirable qu’éprouvant, sans héroïsation appuyée L’année 2026 aura vu une étonnante convergence de films mémoriels consacrés à la Deuxième Guerre mondiale, en…",
+   "source": "Le Temps",
+   "section": "romandie"
+  },
+  {
+   "title": "Cinema 16.12.2026",
+   "link": "https://canal9.ch/de/cinema-16-12-2026-2/",
+   "date": "2026-12-22T15:34:21+00:00",
+   "summary": "Die neusten Blockbuster in den Oberwalliser Kinos. https://www.kino-oberwallis.ch/",
+   "source": "Canal9",
+   "section": "valais"
+  },
+  {
+   "title": "Drumsticks im Zentrum des neuen Auftritts der Trommeltruppe",
+   "link": "https://www.persoenlich.com/prcorporate-communication/drumsticks-im-zentrum-des-neuen-auftritts-der-trommeltruppe",
+   "date": "2026-12-22T15:30:00+01:00",
+   "summary": "Die Berner Agentur macht im Logo der Basler Showformation Stickstoff Drumming Entertainment aus zwei Trommelstöcken einen Buchstaben. Zudem gestaltet sie die Website der Formation neu.",
+   "source": "watson.ch",
+   "section": "romandie"
+  },
+  {
+   "title": "Le canton de Vaud valide les plans d'affectation du domaine d'Isenau aux Diablerets",
+   "link": "https://www.rts.ch/info/regions/vaud/2026/article/les-diablerets-vaud-approuve-le-plan-du-domaine-d-isenau-29456847.html?rts_source=rss_t",
+   "date": "2026-12-22T15:28:56+00:00",
+   "summary": "Le canton de Vaud a approuvé les plans d'affectation d'Isenau, aux Diablerets, visant à relancer le domaine skiable du même nom. La Société coopérative Diablerets-Isenau 360 (Isenau360) a salué une \"avancée majeure\", tout en faisant part de ses inquiétudes liées au financement…",
+   "source": "RTS Info",
+   "section": "romandie"
+  },
+  {
+   "title": "Nations unies: António Guterres fait ses adieux sans connaître son successeur, et laissant la place à un ou une intérimaire?",
+   "link": "https://www.letemps.ch/opinions/nations-unies-antonio-guterres-fait-ses-adieux-sans-connaitre-son-successeur-et-laissant-la-place-a-un-ou-une-interimaire",
+   "date": "2026-12-22T15:18:53+01:00",
+   "summary": "OPINION. Catherine Pollard, secrétaire générale adjointe de Guyana, pourrait assurer l’intérim à la tête de l’ONU, mais cette solution ne résout pas la crise politique qui paralyse la gouvernance mondiale, écrit El Hadji Gorgui Wade Ndoye, correspondant à Genève du «Soleil» de…",
+   "source": "Le Temps",
+   "section": "romandie"
+  },
+  {
+   "title": "Les 10 chiffres clés qui illustrent la procédure judiciaire autour de l'incendie de Crans-Montana",
+   "link": "https://www.rts.ch/info/regions/valais/2026/article/incendie-de-crans-montana-les-10-chiffres-de-la-procedure-29456618.html?rts_source=rss_t",
+   "date": "2026-12-22T14:54:42+00:00",
+   "summary": "Le Ministère public valaisan (MP) a fait le point mardi sur le drame du Constellation à Crans-Montana. Une procédure hors norme résumée en dix chiffres clés (état au 30 novembre dernier).",
+   "source": "RTS Info",
+   "section": "romandie"
+  },
+  {
+   "title": "Pourquoi le franc suisse n’a pas pleinement joué son rôle de valeur refuge en 2026",
+   "link": "https://www.letemps.ch/economie/finance/pourquoi-le-franc-suisse-n-a-pas-pleinement-joue-son-role-de-valeur-refuge-en-2026",
+   "date": "2026-12-22T14:47:41+01:00",
+   "summary": "Contre toute attente, le franc suisse a cédé du terrain cette année face au dollar. Un paradoxe qui s’explique notamment par le différentiel de taux d’intérêt et le retour en force du billet vert. Mais son statut de valeur refuge n’est pas remis en cause Le franc n’a pas…",
+   "source": "Le Temps",
+   "section": "romandie"
+  },
+  {
+   "title": "Carte du Maraudeur, «Gazette du Sorcier» et boîtes de Chocogrenouille: à Neuchâtel, le studio MinaLima, architecte de la magie d’«Harry Potter», expose ses trésors",
+   "link": "https://www.letemps.ch/culture/carte-du-maraudeur-gazette-du-sorcier-et-boites-de-chocogrenouille-a-neuchatel-le-studio-minalima-architecte-de-la-magie-d-harry-potter-expose-ses-tresors",
+   "date": "2026-12-22T14:46:05+01:00",
+   "summary": "Des billets du Poudlard Express aux enseignes de Pré-au-Lard, Miraphora Mina et Eduardo Lima ont façonné l’identité visuelle de la saga. Alors que la série «Harry Potter» débarque ce 25 décembre, La Tour du Fantastique consacre une exposition à ce travail graphique de haute…",
+   "source": "Le Temps",
+   "section": "romandie"
+  },
+  {
+   "title": "La Suisse reste parmi les pays les plus dynamiques en matière de recherche et développement",
+   "link": "https://www.rts.ch/info/sciences-tech/2026/article/recherche-et-developpement-la-suisse-investit-19-milliards-29456630.html?rts_source=rss_t",
+   "date": "2026-12-22T14:45:43+00:00",
+   "summary": "Les entreprises privées en Suisse dépensent toujours plus en recherche et développement. Quelque 19 milliards de francs ont été investis en 2025, selon un rapport présenté mardi par l'Office fédéral de la statistique (OFS).",
+   "source": "RTS Info",
+   "section": "romandie"
+  },
+  {
+   "title": "C’est prouvé, les liens externes réduisent la visibilité de vos publications sur LinkedIn",
+   "link": "https://siecledigital.fr/2026/12/22/cest-prouve-les-liens-externes-reduisent-la-visibilite-de-vos-publications-sur-linkedin/",
+   "date": "2026-12-22T14:43:50+00:00",
+   "summary": "Si vous avez l’habitude d’intégrer des liens externes dans vos publications LinkedIn, une récente étude menée par Buffer pourrait vous inciter à revoir votre stratégie. Des liens externes qui réduisent la portée des posts LinkedIn Une étude réalisée par Buffer s’est intéressée à…",
+   "source": "Siècle Digital",
+   "section": "com-france"
+  },
+  {
+   "title": "La Chine recense trois cas de coronavirus MERS, dont un mortel",
+   "link": "https://www.rts.ch/info/sante/2026/article/coronavirus-mers-trois-cas-recenses-en-chine-dont-un-mortel-29456436.html?rts_source=rss_t",
+   "date": "2026-12-22T14:41:09+00:00",
+   "summary": "Trois cas d'infection par le coronavirus du syndrome respiratoire du Moyen-Orient (MERS-CoV), dont un mortel, ont été recensés dans la région autonome ouïghoure du Xinjiang, en Chine, a annoncé dimanche l'Organisation mondiale de la santé (OMS). L'origine de ces contaminations…",
+   "source": "RTS Info",
+   "section": "romandie"
+  },
+  {
+   "title": "Google reconnaît les effets néfastes de l’IA sur le trafic des sites web puis se rétracte",
+   "link": "https://siecledigital.fr/2026/12/22/google-reconnait-les-effets-nefastes-de-lia-sur-le-trafic-des-sites-web-puis-se-retracte/",
+   "date": "2026-12-22T14:38:56+00:00",
+   "summary": "Certains professionnels ont tendance à dire qu’il ne faut pas toujours écouter Google, car ses directives ne sont pas forcément les bonnes. Cela semble se confirmer avec cette nouvelle actualité concernant la recherche IA. Dans un article, supprimé depuis du blog de Google…",
+   "source": "Siècle Digital",
+   "section": "com-france"
+  },
+  {
+   "title": "WhatsApp pourra bientôt vous envoyer des e-mails et voici pourquoi",
+   "link": "https://siecledigital.fr/2026/12/22/whatsapp-pourra-bientot-vous-envoyer-des-e-mails-et-voici-pourquoi/",
+   "date": "2026-12-22T14:34:36+00:00",
+   "summary": "L’application de messagerie WhatsApp teste une toute nouvelle fonctionnalité. Elle pourra bientôt vous envoyer des e-mails. Une nouvelle fonctionnalité bientôt disponible sur WhatsApp L’application de messagerie WhatsApp, qui vous permettra d’acheter un forfait mobile pour vos…",
+   "source": "Siècle Digital",
+   "section": "com-france"
+  },
+  {
+   "title": "Le canton de Vaud accepte les plans d’affectation du domaine skiable d’Isenau",
+   "link": "https://www.letemps.ch/suisse/vaud/le-canton-de-vaud-accepte-les-plans-d-affectation-du-domaine-skiable-d-isenau",
+   "date": "2026-12-22T14:33:16+01:00",
+   "summary": "La coopérative Isenau360 se réjouit de cette étape décisive après dix ans de mobilisation. Elle appelle toutefois le Conseil d’Etat à clarifier son soutien financier, craignant que les conditions de financement compromettent le projet Le canton de Vaud a approuvé les plans…",
+   "source": "Le Temps",
+   "section": "romandie"
+  },
+  {
+   "title": "«Ici, on a juste envie de reconstruire pour se reconstruire»: le calvaire des victimes, cinq mois après les mégafeux de Gironde",
+   "link": "https://www.letemps.ch/monde/france/ici-on-a-juste-envie-de-reconstruire-pour-se-reconstruire-le-calvaire-des-victimes-cinq-mois-apres-les-megafeux-de-gironde",
+   "date": "2026-12-22T14:28:05+01:00",
+   "summary": "Cet été, les incendies de Gironde ont détruit plus de 200 maisons dans la région. Cet hiver, les habitants font toujours face aux multiples difficultés – matérielles comme psychologiques – de la reconstruction Dès l’arrivée au Porge, les traces du feu sont bien visibles. Par…",
+   "source": "Le Temps",
+   "section": "romandie"
+  },
+  {
+   "title": "Les cyberattaques se multiplient contre les banques françaises et l’IA pourrait aggraver la situation",
+   "link": "https://siecledigital.fr/2026/12/22/les-cyberattaques-se-multiplient-contre-les-banques-francaises-et-lia-pourrait-aggraver-la-situation/",
+   "date": "2026-12-22T14:27:52+00:00",
+   "summary": "Les IA s’améliorent de jour en jour et pourraient menacer la sécurité du système bancaire. Les autorités financières s’inquiètent notamment de leur utilisation par les cybercriminels. En effet, l’intelligence artificielle accroît le risque de cyberattaques. L’intelligence…",
+   "source": "Siècle Digital",
+   "section": "com-france"
+  },
+  {
+   "title": "Faut-il éviter d’ajouter des liens dans ses publications LinkedIn ?",
+   "link": "https://www.blogdumoderateur.com/faut-il-eviter-ajouter-liens-publications-linkedin/",
+   "date": "2026-12-22T14:19:34+00:00",
+   "summary": "Une étude de Buffer portant sur plus de 3 millions de publications éclaire un débat qui anime la communauté du réseau social depuis plusieurs années.",
+   "source": "Blog du Modérateur",
+   "section": "com-france"
+  },
+  {
+   "title": "Top 2026: notre sélection des dix meilleures bandes dessinées de l'année",
+   "link": "https://www.rts.ch/info/culture/livres/2026/article/les-10-meilleures-bandes-dessinees-de-l-annee-29448912.html?rts_source=rss_t",
+   "date": "2026-12-22T14:05:48+00:00",
+   "summary": "Les journalistes et spécialistes BD de RTS Culture Sarah Clément et Gilles de Diesbach livrent leur best of 2026. Dix récits remarquables à lire entre univers spatial, récit d'apprentissage, soulèvement en Corée du Sud, créatures légendaires ou vacances d'une adolescente.",
+   "source": "RTS Info",
+   "section": "romandie"
+  },
+  {
+   "title": "Le Jura crée une unité médico-légale pour mieux prendre en charge les victimes de violences",
+   "link": "https://www.rts.ch/info/regions/jura/2026/article/violences-domestiques-le-jura-cree-une-unite-medico-legale-29456218.html?rts_source=rss_t",
+   "date": "2026-12-22T13:29:08+00:00",
+   "summary": "Le Jura aura son unité de prise en charge médico-légale des victimes de violences domestique, familiale et communautaire. Le gouvernement cantonal vient de valider sa création. Tous les cantons romands disposent désormais d'une unité spécialisée dans la médecine des violences.",
+   "source": "RTS Info",
+   "section": "romandie"
+  },
+  {
+   "title": "Défaillances policières: moins punir individuellement pour mieux identifier, réparer et prévenir",
+   "link": "https://www.letemps.ch/opinions/defaillances-policieres-moins-punir-individuellement-pour-mieux-identifier-reparer-et-prevenir",
+   "date": "2026-12-22T13:17:30+01:00",
+   "summary": "OPINION. Mieux identifier et réparer les erreurs policières profiterait davantage aux victimes que la seule punition individuelle, même si l’arbitrage reste délicat pour les fautes graves ou intentionnelles, écrit l’avocat vaudois Germain Quach Samedi 5 décembre, plusieurs…",
+   "source": "Le Temps",
+   "section": "romandie"
+  },
+  {
+   "title": "Alexandre Grandjean, un éditeur romand dans le fût des mots",
+   "link": "https://www.letemps.ch/culture/livres/alexandre-grandjean-un-editeur-romand-dans-le-fut-des-mots",
+   "date": "2026-12-22T12:51:22+01:00",
+   "summary": "A la tête des Editions Hélice Hélas à Vevey, qui fêtent leur 15e anniversaire, l'«éditeur-anthropologue» a compris le travail des mots en côtoyant la culture de la vigne. Portrait Ce dimanche de novembre, dans les nouveaux locaux de la RTS, à Ecublens, le Prix du public est…",
+   "source": "Le Temps",
+   "section": "romandie"
+  },
+  {
+   "title": "Virtuelle Models stehen der Branche offen",
+   "link": "https://www.persoenlich.com/digital/virtuelle-models-stehen-der-branche-offen",
+   "date": "2026-12-22T12:05:00+01:00",
+   "summary": "Eine Schweizer Softwarefirma gibt das für Chicorée entwickelte KI-Fotoprogramm für andere Modefirmen frei. Für Studioaufnahmen genügen Bilder der einzelnen Kleidungsstücke.",
+   "source": "watson.ch",
+   "section": "romandie"
+  },
+  {
+   "title": "(Pop) L’Iran a décidé d’interdire “GTA VI”, et ce n’est pas le seul… HugoDécrypte",
+   "link": "https://shows.acast.com/les-actus-du-jour-hugo-decrypte/episodes/pop-liran-a-decide-dinterdire-gta-vi-et-ce-nest-pas-le-seul",
+   "date": "2026-12-22T12:00:00+00:00",
+   "summary": "Chaque jour, en quelques minutes, un résumé de l’actualité culturelle. Rapide, facile, accessible. **📺 Pour découvrir et vous abonner à notre chaine YouTube \"Grands Formats\" (interviews, enquêtes, reportages) : https://hugodecrypte.com/gfpodcast** **💼 Pour trouver un stage, alternance ou CDD/CDI : https://hugodecrypte.com/jobboardpodcast** **🗞️ L'essentiel de l'actualité, gratuitement, par email : https://hugodecrypte.com/kesselpodcast** Et pour suivre l'actualité sur Instagram : ** https://hugodecrypte.com/instapodcast** DES LIENS POUR EN SAVOIR PLUS Iran GTA VI : Le Monde , France Info Dune 3 en Chine : BFMTV , Le Parisien Timothée Chalamet et IA : BFMTV , RTL L’Attaque des Titans : Konbini , Deadline Frankie Valli : Le Monde , France Info Écriture : Patti Delaspre et Blanche Vathonne Incarnation : Blanche Vathonne Hébergé par Acast. Visitez acast.com/privacy pour plus d'informations.",
+   "source": "HugoDécrypte (podcast)",
+   "section": "international"
+  },
+  {
+   "title": "SRF wahrte zu wenig Distanz zu «Genozid»",
+   "link": "https://www.persoenlich.com/medien/srf-wahrte-zu-wenig-distanz-zu-genozid",
+   "date": "2026-12-22T11:50:00+01:00",
+   "summary": "Die Beschwerdeinstanz rügt ein Interview von Radio SRF mit einer aus Gaza geflüchteten Journalistin. Einer knappen Mehrheit fehlte die Abgrenzung der Redaktion vom Völkermordvorwurf.",
+   "source": "watson.ch",
+   "section": "romandie"
+  },
+  {
+   "title": "Hershey’s Serves as Co-Marketing Partner for HBO’s Harry Potter Series",
+   "link": "https://www.adweek.com/brand-marketing/hersheys-serves-as-co-marketing-partner-for-hbos-harry-potter-series/",
+   "date": "2026-12-22T11:38:51+00:00",
+   "summary": "The Hershey Co. will serve as the co-marketing partner for Harry Potter and the Philosopher’s Stone.",
+   "source": "Adweek",
+   "section": "international"
+  },
+  {
+   "title": "L'armée suisse achète un système de défense sol-air allemand pour un demi-milliard de francs",
+   "link": "https://www.rts.ch/info/suisse/2026/article/armee-suisse-500-millions-pour-un-systeme-de-defense-sol-air-29456562.html?rts_source=rss_t",
+   "date": "2026-12-22T11:30:47+00:00",
+   "summary": "La Suisse va acheter huit unités de défense antiaérienne Skyranger 35 à l'entreprise allemande Rheinmetall. Ce système, qui devrait coûter environ un demi-milliard de francs, doit permettre de \"renforcer la protection des infrastructures civiles et militaires critiques\", assure…",
+   "source": "RTS Info",
+   "section": "romandie"
+  },
+  {
+   "title": "Zeitungen werben mit ihrem Handwerk",
+   "link": "https://www.persoenlich.com/kategorie-werbung/zeitungen-werben-mit-ihrem-handwerk",
+   "date": "2026-12-22T11:30:00+01:00",
+   "summary": "Redaktorinnen und Redaktoren geben in neuen TV-Spots Einblick in ihre Arbeit. Jeder der sechs beteiligten Tamedia-Titel hat einen eigenen Film, der auch im Kino und auf digitalen Plattformen läuft.",
+   "source": "watson.ch",
+   "section": "romandie"
+  },
+  {
+   "title": "Du mikado aux probabilités de poker: mettez votre esprit mathématique au défi avec nos dix-huit énigmes",
+   "link": "https://www.letemps.ch/sciences/du-mikado-aux-probabilites-de-poker-mettez-votre-esprit-mathematique-au-defi-avec-nos-dix-huit-enigmes",
+   "date": "2026-12-22T11:17:42+01:00",
+   "summary": "En collaboration avec la Fédération suisse des jeux mathématiques, «Le Temps» publie comme chaque année à pareille époque les énoncés des quarts de finale du Championnat international des jeux mathématiques et logiques. De quoi exercer la sagacité des petits et des grands…",
+   "source": "Le Temps",
+   "section": "romandie"
+  },
+  {
+   "title": "La Genevoise Irikanto dévoile un univers lumineux dans son premier mini-album 'Pebbles'",
+   "link": "https://www.rts.ch/info/culture/musiques/2026/article/la-genevoise-irikanto-sort-pebbles-son-premier-ep-soul-pop-29451222.html?rts_source=rss_t",
+   "date": "2026-12-22T11:01:09+00:00",
+   "summary": "L'autrice-compositrice et interprète genevoise Irikanto porte un prénom malgache prédestiné, signifiant \"le fait d'aimer ce qui est beau\". La chanteuse dévoile un univers lumineux et sensible à la croisée de la soul, de la pop et du groove dans un premier EP intitulé 'Pebbles',…",
+   "source": "RTS Info",
+   "section": "romandie"
+  },
+  {
+   "title": "Kopierter Game-Look bringt Marken Spott ein",
+   "link": "https://www.persoenlich.com/kategorie-werbung/kopierter-game-look-bringt-marken-spott-ein",
+   "date": "2026-12-22T10:40:00+01:00",
+   "summary": "Eine Auswertung von Tausenden Kommentaren zeigt, wie Werbeposts mit Anspielungen auf das Videospiel GTA VI ankamen. Hyundai lieferte demnach ein gutes und ein schlechtes Beispiel, der KI-Trailer der Migros erntete viel Kritik.",
+   "source": "watson.ch",
+   "section": "romandie"
+  },
+  {
+   "title": "A Bâle, 73 cas contacts de la rougeole placés en quarantaine",
+   "link": "https://www.letemps.ch/suisse/suisse-alemanique/a-bale-73-cas-contact-de-la-rougeole-places-en-quarantaine",
+   "date": "2026-12-22T10:39:09+01:00",
+   "summary": "Les autorités sanitaires cantonales maintiennent la vigilance malgré l’absence de nouveaux cas depuis l’alerte du 15 décembre. La période d’incubation peut s’étendre jusqu’à trois semaines Septante-trois personnes sont en quarantaine dans les cantons de Bâle-Ville et…",
+   "source": "Le Temps",
+   "section": "romandie"
+  },
+  {
+   "title": "Panne informatique majeure aux HUG: «Tous les services véritablement urgents ont pu être rétablis»",
+   "link": "https://www.letemps.ch/suisse/geneve/panne-informatique-majeure-aux-hug-tous-les-services-veritablement-urgents-ont-pu-etre-retablis",
+   "date": "2026-12-22T10:38:55+01:00",
+   "summary": "Les Hôpitaux universitaires de Genève se sont réveillés mardi matin avec les «services essentiels» en état de marche, ont affirmé leurs responsables. Les opérations électives ont pu reprendre. La journée a toutefois été chargée pour les services techniques «Tous les services…",
+   "source": "Le Temps",
+   "section": "romandie"
+  },
+  {
+   "title": "Anthropic lance Claude Sonnet 5.6 et Claude Opus 5.6 : ce qui change",
+   "link": "https://www.blogdumoderateur.com/anthropic-lance-claude-sonnet-opus-5-6/",
+   "date": "2026-12-22T10:09:07+00:00",
+   "summary": "Anthropic lance deux nouvelles versions de ses modèles, sans changer leurs tarifs. Elles s'accompagnent de garde-fous qui limitent certaines recherches en IA.",
+   "source": "Blog du Modérateur",
+   "section": "com-france"
+  },
+  {
+   "title": "OpenAI lance ChatGPT for Marketing, un plugin pour créer des campagnes fidèles à sa marque",
+   "link": "https://www.blogdumoderateur.com/openai-chatgpt-for-marketing/",
+   "date": "2026-12-22T10:08:17+00:00",
+   "summary": "Les professionnels du marketing disposent désormais d'un espace de travail dans ChatGPT pour réaliser des benchmarks, rédiger des briefs ou créer des assets pour leurs campagnes.",
+   "source": "Blog du Modérateur",
+   "section": "com-france"
+  },
   {
    "title": "Le Genevois Ulisses Garcia, résilient de la République, plusieurs fois rejeté à l’OM, et à nouveau titulaire",
    "link": "https://www.letemps.ch/sport/football/ulisses-garcia-resilient-de-la-republique-plusieurs-fois-rejete-a-l-om-et-a-nouveau-titulaire",
@@ -11,11 +403,19 @@
    "section": "romandie"
   },
   {
-   "title": "Journalist erhält keinen Verpflegungsabzug",
-   "link": "https://www.persoenlich.com/gesellschaft/journalist-erhalt-keinen-verpflegungsabzug",
+   "title": "Journalist darf Mittagessen nicht abziehen",
+   "link": "https://www.persoenlich.com/gesellschaft/journalist-darf-mittagessen-nicht-abziehen",
    "date": "2026-12-22T10:00:00+01:00",
    "summary": "Das Zürcher Verwaltungsgericht hat einem Journalisten den Steuerabzug für auswärtiges Essen verweigert. Der Mann wohnt nur 350 Meter von seinem Arbeitsplatz entfernt.",
    "source": "watson.ch",
+   "section": "romandie"
+  },
+  {
+   "title": "Plus de 350 personnes ont écrit à des personnes âgées à l'appel d'une étudiante",
+   "link": "https://www.rts.ch/info/societe/2026/article/solitude-des-personnes-agees-350-lettres-ecrites-pour-noel-29456457.html?rts_source=rss_t",
+   "date": "2026-12-22T09:50:39+00:00",
+   "summary": "Une jeune Vaudoise de 19 ans a lancé un appel sur les réseaux sociaux pour briser la solitude des personnes âgées dans les EMS à l'approche de Noël. Elle a récolté plus de 350 lettres, poèmes et dessins venus de toute la Suisse romande, qu'elle est allée distribuer en personne.…",
+   "source": "RTS Info",
    "section": "romandie"
   },
   {
@@ -25,6 +425,14 @@
    "summary": "Une étude confirme la domination d’une poignée de langues dans la qualité et l’efficacité des IA. Pour les autres, les modèles s’avèrent imprécis dans leurs réponses et engendrent une plus forte dépense d’énergie et un coût plus élevé «Traduire un texte avec une IA coûte 2,9…",
    "source": "Le Temps",
    "section": "romandie"
+  },
+  {
+   "title": "Recherche IA et baisse des clics : Google plaide l’erreur éditoriale après un article embarrassant",
+   "link": "https://www.abondance.com/20261222-3197516-recherche-ia-baisse-clics-google-article-erreur.html",
+   "date": "2026-12-22T09:43:22+00:00",
+   "summary": "Ce qu'il faut retenir : Google a retiré un article du blog Google Cloud, daté du 15 décembre 2026, selon lequel « beaucoup moins de gens » cliquent vers la source lorsqu'une IA leur fournit directement une réponse. Un porte-parole a déclaré à TechCrunch que le texte, écrit par…",
+   "source": "Abondance",
+   "section": "com-france"
   },
   {
    "title": "Le Parlement veut revoir la formulation de la date limite de consommation sur les étiquettes",
@@ -83,12 +491,28 @@
    "section": "romandie"
   },
   {
+   "title": "The Atlantic Is Selling Advertisers AI Visibility, Even As It Blocks AI Crawlers",
+   "link": "https://www.adweek.com/media/atlantic-advertisers-ai-visibility-pro-rata/",
+   "date": "2026-12-22T08:00:00+00:00",
+   "summary": "Through a partnership with ProRata, the publisher is optimizing its branded content to surface in answer engines.",
+   "source": "Adweek",
+   "section": "international"
+  },
+  {
    "title": "Taxis werben mit Hologrammen für Wingo",
    "link": "https://www.persoenlich.com/marketing/taxis-werben-mit-hologrammen-fur-wingo",
    "date": "2026-12-22T07:55:00+01:00",
    "summary": "Zum Jahresende sind in Zürich, Bern, Lausanne und Genf über 20 Taxis im Look der Swisscom-Marke Wingo unterwegs. Ein Teil davon zeigt an ausgewählten Standorten animierte 3D-Motive.",
    "source": "watson.ch",
    "section": "romandie"
+  },
+  {
+   "title": "Marketers, Synthetic Data Is Coming for More of Your Research",
+   "link": "https://www.adweek.com/brand-marketing/marketers-synthetic-data-is-coming-for-more-of-your-research/",
+   "date": "2026-12-22T07:43:35+00:00",
+   "summary": "Pew's AI twins may have flunked, but that won't stop synthetic research from claiming a bigger share of insight work.",
+   "source": "Adweek",
+   "section": "international"
   },
   {
    "title": "Ce que le Wrapped de Spotify révèle vraiment de vous et de votre vie privée",
@@ -118,7 +542,7 @@
    "title": "«Une corruption stupéfiante»: le gouvernement américain trouve un accord pour vendre une parcelle du siège de la Croix-Rouge au musée Trump",
    "link": "https://www.letemps.ch/monde/ameriques/une-corruption-stupefiante-le-gouvernement-americain-trouve-un-accord-pour-vendre-une-parcelle-du-siege-de-la-croix-rouge-au-musee-trump",
    "date": "2026-12-22T07:16:08+01:00",
-   "summary": "Qualifiée d’illégale par la Croix-Rouge, une telle vente donnerait à Donald Trump une implantation durable à quelques centaines de mètres de la maison blanche. Le prix de vente serait aussi inférieur à sa valeur réelle Le gouvernement américain a trouvé un accord pour vendre au…",
+   "summary": "Qualifiée d’illégale par la Croix-Rouge, une telle vente donnerait à Donald Trump une implantation durable à quelques centaines de mètres de la Maison-Blanche. Le prix de vente serait aussi inférieur à sa valeur réelle Le gouvernement américain a trouvé un accord pour vendre au…",
    "source": "Le Temps",
    "section": "romandie"
   },
@@ -131,44 +555,12 @@
    "section": "com-suisse"
   },
   {
-   "title": "La panne informatique est en grande partie résolue aux Hôpitaux universitaires de Genève",
-   "link": "https://www.rts.ch/info/regions/geneve/2026/article/hug-la-panne-informatique-est-en-grande-partie-resolue-29456341.html?rts_source=rss_t",
-   "date": "2026-12-22T06:56:17+00:00",
-   "summary": "La situation est revenue en grande partie à la normale aux Hôpitaux universitaires de Genève (HUG), après une panne informatique qui a semé la pagaille. Depuis 23h00 lundi, le système informatique de l'hôpital se remet peu à peu en place, après le redémarrage des services.",
-   "source": "RTS Info",
-   "section": "romandie"
-  },
-  {
-   "title": "Derniers coups de bâton, derniers selfies: c’est la fin de la retraite de kung-fu Shaolin",
-   "link": "https://www.letemps.ch/heidi/derniers-coups-de-baton-derniers-selfies-c-est-la-fin-de-la-retraite-de-kung-fu-shaolin",
-   "date": "2026-12-22T06:48:21+01:00",
-   "summary": "HEIDI.NEWS – Le stage du Suisse Sacha Wenk, dit «Shaolin Kid», se termine à Champéry. Les uns repartent avec des images spectaculaires, les autres se demandent encore ce qu’est le ch’i. Notre journaliste rentre chez lui et coupe son téléphone",
-   "source": "Le Temps",
-   "section": "romandie"
-  },
-  {
-   "title": "Gaza dans la nuit de l’humanité",
-   "link": "https://www.letemps.ch/opinions/gaza-dans-la-nuit-de-l-humanite",
-   "date": "2026-12-22T06:41:35+01:00",
-   "summary": "OPINION. Depuis le cessez-le-feu d’octobre 2025, quatre personnes sont tuées chaque jour, dont un enfant, tandis que 1,4 million de Gazaouis vivent sous tente dans des conditions propices aux épidémies, rappelle Nago Humbert, directeur de l’Observatoire éthique et santé…",
-   "source": "Le Temps",
-   "section": "romandie"
-  },
-  {
-   "title": "Depuis un souterrain à Kiev, des pilotes de drones ukrainiens frappent à des centaines de kilomètres, sur le front",
-   "link": "https://www.letemps.ch/monde/europe/depuis-un-souterrain-a-kiev-des-pilotes-de-drones-ukrainiens-frappent-a-des-centaines-de-kilometres-sur-le-front",
-   "date": "2026-12-22T06:37:05+01:00",
-   "summary": "Créée en 2022 par un ancien producteur de télévision, Lazar’s Group est l’une des rares unités à mener des opérations à distance. Les pilotes protègent en même temps le ciel de la capitale en interceptant les drones russes. Reportage Une salle sans fenêtre, quelque part à Kiev.…",
-   "source": "Le Temps",
-   "section": "romandie"
-  },
-  {
-   "title": "Ignazio Cassis: «Les relations avec l’UE me collent à la peau et marqueront à jamais ma carrière politique»",
-   "link": "https://www.letemps.ch/suisse/tessin/ignazio-cassis-les-relations-avec-l-ue-me-collent-a-la-peau-et-marqueront-a-jamais-ma-carriere-politique",
-   "date": "2026-12-22T06:04:54+01:00",
-   "summary": "Il a été élu président de la Confédération dans la foulée de l’élection de Marco Chiesa au Conseil fédéral. Ignazio Cassis prend les rênes du pays dès le 1er janvier. Pour «Le Temps», il revient sur cette double présence tessinoise au gouvernement et sur ses objectifs pour 2027…",
-   "source": "Le Temps",
-   "section": "romandie"
+   "title": "Fetch’s Microdrama Success Has It Rethinking Big-Ticket Ads",
+   "link": "https://www.adweek.com/creativity/fetchs-microdrama-success-has-it-rethinking-big-ticket-ads/",
+   "date": "2026-12-22T06:56:30+00:00",
+   "summary": "Fetch's holiday microdrama generated more than twice the impressions of its last Super Bowl campaign at one-eighth of the cost.",
+   "source": "Adweek",
+   "section": "international"
   },
   {
    "title": "La triste fin d’Arc, le navigateur web qui voulait changer les règles du jeu",
@@ -177,6 +569,30 @@
    "summary": "Adulé par ses fidèles, mais boudé par le grand public, Arc a tiré sa révérence ce mardi. Sa société créatrice se consacre désormais au développement de Dia, un navigateur articulé autour de l'IA. Un beau gâchis.",
    "source": "Blog du Modérateur",
    "section": "com-france"
+  },
+  {
+   "title": "The 8 Creator Deals That Defined 2026",
+   "link": "https://www.adweek.com/media/creator-deals-defined-2026/",
+   "date": "2026-12-22T06:00:00+00:00",
+   "summary": "More than a dozen executives name the acquisitions and partnerships that reshaped creator marketing in 2026.",
+   "source": "Adweek",
+   "section": "international"
+  },
+  {
+   "title": "31 Big CMO Moves From 2026: Amex, OpenAI, McDonald’s, Unilever, and More",
+   "link": "https://www.adweek.com/brand-marketing/31-big-cmo-moves-from-2026-amex-openai-mcdonalds-unilever-and-more/",
+   "date": "2026-12-22T06:00:00+00:00",
+   "summary": "ADWEEK looks back on the top marketer moves that defined the year.",
+   "source": "Adweek",
+   "section": "international"
+  },
+  {
+   "title": "The 6 Retail Media Trends That Shaped 2026",
+   "link": "https://www.adweek.com/commerce/the-6-retail-media-trends-that-shaped-2026/",
+   "date": "2026-12-22T06:00:00+00:00",
+   "summary": "From AI to streaming, retail media redefined itself this year.",
+   "source": "Adweek",
+   "section": "international"
   },
   {
    "title": "Les Etats-Unis cherchent-ils à influencer l'OMM sur la question du climat?",
@@ -227,115 +643,11 @@
    "section": "international"
   },
   {
-   "title": "En direct, Moyen-Orient – Le nouveau premier ministre israélien va rencontrer Donald Trump aux États-Unis",
-   "link": "https://www.letemps.ch/monde/moyenorient/en-direct-moyen-orient-deux-navires-signalent-un-incendie-dans-le-detroit-d-ormuz",
-   "date": "2026-12-22T03:54:56+01:00",
-   "summary": "Le nouveau premier ministre israélien Gadi Eisenkot doit rencontrer Donald Trump pour la première fois mardi aux États-Unis, et tenter de convaincre qu’il est un partenaire fiable et conciliant comme son prédécesseur Benyamin Netanyahou, longtemps proche allié du président…",
-   "source": "Le Temps",
-   "section": "romandie"
-  },
-  {
-   "title": "L’Australie redoute une deuxième vague de cyberattaques menées par des criminels «opportunistes»",
-   "link": "https://www.letemps.ch/cyber/l-australie-redoute-une-deuxieme-vague-de-cyberattaques-menees-par-des-criminels-opportunistes",
-   "date": "2026-12-22T03:37:43+01:00",
-   "summary": "Le Renseignement australien estime que les récentes cyberattaques visant le pays sont l’œuvre de criminels «opportunistes» plutôt que d’acteurs étatiques. Le gouvernement redoute une deuxième vague Des criminels opportunistes, et non des acteurs étatiques, sont à l’origine d’une…",
-   "source": "Le Temps",
-   "section": "romandie"
-  },
-  {
-   "title": "Pékin menace et les alliés de Washington s’inquiètent après l’adoption par le Congrès de restrictions à l’exportation de puces",
-   "link": "https://www.letemps.ch/economie/pekin-menace-et-les-allies-de-washington-s-inquietent-apres-l-adoption-par-le-congres-de-restrictions-a-l-exportation-de-puces",
-   "date": "2026-12-22T03:28:49+01:00",
-   "summary": "Après le Sénat dimanche, la Chambre des représentants a adopté lundi à l’unanimité le texte qui restreint les exportations américaines de puces informatiques. La nouvelle loi agace la Chine, qui promet de riposter, tandis que les Européens, Pays-Bas et ASML en tête, s’inquiètent…",
-   "source": "Le Temps",
-   "section": "romandie"
-  },
-  {
-   "title": "SpaceX lance sa megafusée Starship et va tenter le rattrapage de ses deux étages",
-   "link": "https://www.letemps.ch/sciences/spacex-lance-sa-megafusee-starship-et-va-tenter-le-rattrapage-de-ses-deux-etages",
-   "date": "2026-12-22T03:22:25+01:00",
-   "summary": "L'étage inférieur a d'ores et déjà été rattrapé avec succès par les immenses bras métalliques du pas de tir environ 6 minutes après le décollage, lundi. Le vaisseau doit lui poursuivre sa route pour déployer 24 satellites Starlink en orbite avant d'être récupéré au bout de plus…",
-   "source": "Le Temps",
-   "section": "romandie"
-  },
-  {
-   "title": "Le Conseil de sécurité de l’ONU recommande Catherine Pollard pour diriger l’ONU par intérim",
-   "link": "https://www.letemps.ch/monde/le-conseil-de-securite-de-l-onu-recommande-catherine-pollard-pour-diriger-l-onu-par-interim",
-   "date": "2026-12-22T03:14:11+01:00",
-   "summary": "Haute responsable chargée de la gestion des Nations unies et originaire du Guyana, Catherine Pollard assurera l’intérim à la tête de l’organisation entre le 1er janvier 2027 et le 28 février 2027. Tout laisse à penser que les 193 États membres de l’Assemblée générale se…",
-   "source": "Le Temps",
-   "section": "romandie"
-  },
-  {
    "title": "Le Congrès américain limite l'exportation de puces informatiques, Pékin promet de riposter",
    "link": "https://www.rts.ch/info/monde/2026/article/puces-informatiques-les-etats-unis-restreignent-les-exportations-29456280.html?rts_source=rss_t",
    "date": "2026-12-21T23:20:17+00:00",
    "summary": "Le Congrès américain a adopté lundi un projet de loi-phare pour restreindre les exportations de puces informatiques. Avant même le vote, Pékin avait promis une réponse \"vigoureuse\", accentuant le risque de reprise du conflit commercial entre les deux puissances.",
    "source": "RTS Info",
-   "section": "romandie"
-  },
-  {
-   "title": "Première victoire de la saison pour Loïc Meillard, en grande forme malgré un virus",
-   "link": "https://www.letemps.ch/sport/ski-snowboard/premiere-victoire-de-la-saison-pour-loic-meillard-en-grande-forme-malgre-un-virus",
-   "date": "2026-12-21T22:20:40+01:00",
-   "summary": "Le Valaisan d’origine neuchâteloise a remporté ce lundi soir le slalom nocturne d’Alta Badia devant le Français Clément Noël et le Finlandais Eduard Hallberg. Nouvelle balise dans une première partie de saison de très belle facture La voilà, cette première victoire de la saison…",
-   "source": "Le Temps",
-   "section": "romandie"
-  },
-  {
-   "title": "Fâché par une hausse de la TVA, Canal+ menace de ne plus soutenir le cinéma français",
-   "link": "https://www.letemps.ch/monde/france/fache-par-une-hausse-de-la-tva-canal-menace-de-ne-plus-soutenir-le-cinema-francais",
-   "date": "2026-12-21T21:41:42+01:00",
-   "summary": "Premier financeur du cinéma français, Canal+ menace d'une possible dénonciation de ses accords avec la branche. Le groupe fait pression contre un doublement de la TVA qui lui est appliquée Coup de tonnerre dans l’audiovisuel français: le groupe Canal+, premier financeur du…",
-   "source": "Le Temps",
-   "section": "romandie"
-  },
-  {
-   "title": "Une pollution aux hydrocarbures en Haute-Savoie menace l'Arve et le Rhône genevois",
-   "link": "https://www.letemps.ch/suisse/geneve/une-pollution-aux-hydrocarbures-en-haute-savoie-menace-l-arve-et-le-rhone-genevois",
-   "date": "2026-12-21T21:22:35+01:00",
-   "summary": "Des hydrocarbures détectés lundi à Marnaz (FR) n'avaient pas encore atteint le canton en fin de journée. Des barrages préventifs sont installés sur quatre sites à haute valeur écologique Des hydrocarbures ont atteint lundi l’Arve à Marnaz, en Haute-Savoie, à une trentaine de…",
-   "source": "Le Temps",
-   "section": "romandie"
-  },
-  {
-   "title": "Malgré les efforts français, Washington prépare le retrait de l’ONU du sud du Liban, la Suisse sollicitée",
-   "link": "https://www.letemps.ch/monde/moyenorient/malgre-les-efforts-francais-washington-prepare-le-retrait-de-l-onu-du-sud-du-liban-la-suisse-sollicitee",
-   "date": "2026-12-21T21:16:22+01:00",
-   "summary": "Emmanuel Macron est arrivé lundi au Liban, à dix jours de l’expiration du mandat de la Finul. Malgré les efforts français pour préserver une présence onusienne dans la région, Washington prépare la relève. La Suisse a été sollicitée Emmanuel Macron est arrivé lundi après-midi au…",
-   "source": "Le Temps",
-   "section": "romandie"
-  },
-  {
-   "title": "Neue Chefs beim Dutti-Konzern",
-   "link": "https://www.persoenlich.com/gesellschaft/neue-chefs-beim-dutti-konzern-1",
-   "date": "2026-12-21T21:15:00+01:00",
-   "summary": "Thomas Eisele übernimmt ab Mitte Juli 2027 die Spitze des orangen Riesen. Er soll die Migros in eine neue Zukunft führen.",
-   "source": "watson.ch",
-   "section": "romandie"
-  },
-  {
-   "title": "L'Espagne au seuil d'un tournant historique: l'extrême droite de Vox pourrait entrer au gouvernement",
-   "link": "https://www.letemps.ch/monde/europe/l-espagne-au-seuil-d-un-tournant-historique-l-extreme-droite-de-vox-pourrait-entrer-au-gouvernement",
-   "date": "2026-12-21T21:10:22+01:00",
-   "summary": "Les deux formations de droite ont scellé lundi un premier pacte sur la présidence du Parlement qui s'ouvre mercredi. Ce serait la première fois depuis la mort de Franco que l'extrême droite entrerait au gouvernement Le Parti populaire (PP, droite), arrivé en tête des…",
-   "source": "Le Temps",
-   "section": "romandie"
-  },
-  {
-   "title": "Prévue à la baisse, la consommation de charbon n’aura toujours pas entamé son repli en 2026",
-   "link": "https://www.letemps.ch/economie/energie/prevue-a-la-baisse-la-consommation-de-charbon-n-aura-toujours-pas-entame-son-repli-en-2026",
-   "date": "2026-12-21T21:09:05+01:00",
-   "summary": "L’année du pic de la demande pour la roche fossile est sans cesse repoussée. Cette fois, ce sont les prix du gaz et la météo qui expliquent son attrait grandissant, selon l’Agence internationale de l’énergie Le 13 décembre, 42 personnes sont mortes à la suite d’une explosion…",
-   "source": "Le Temps",
-   "section": "romandie"
-  },
-  {
-   "title": "«Das Zelt» ist grösser als ich",
-   "link": "https://www.persoenlich.com/gesellschaft/das-zelt-ist-grosser-als-ich",
-   "date": "2026-12-21T20:40:00+01:00",
-   "summary": "Vor kurzem hat «Das Zelt»-Gründer und Direktor Adrian Steiner verkündet, dass sein Unternehmen trotz Teilkonkurs weitermachen will. Gegenüber persoenlich.com spricht er über die gescheiterte Sanierung, die neuen Investoren und seinen Kampf für den Fortbestand von «Das Zelt».",
-   "source": "watson.ch",
    "section": "romandie"
   },
   {
@@ -395,22 +707,6 @@
    "section": "valais"
   },
   {
-   "title": "Hackerangriff weniger erfolgreich als berürchtet",
-   "link": "https://www.persoenlich.com/marketing/hackerangriff-weniger-erfolgreich-als-berurchtet",
-   "date": "2026-12-21T17:50:00+01:00",
-   "summary": "Glück im Unglück: Bei einem Hackenaufgriff auf einen ehemaligen Versicherungspartner flossen weniger Daten ab als zunächst angenommen.",
-   "source": "watson.ch",
-   "section": "romandie"
-  },
-  {
-   "title": "Deux plaintes contre la RTS concernant la Société de navigation sur les lacs de Neuchâtel et Morat admises par l'AIEP",
-   "link": "https://www.rts.ch/info/suisse/2026/article/reportages-sur-la-lnm-l-aiep-admet-deux-plaintes-contre-la-rts-29455954.html?rts_source=rss_t",
-   "date": "2026-12-21T17:35:09+00:00",
-   "summary": "L'Autorité indépendante d'examen des plaintes en matière de radio-télévision (AIEP) a admis deux des trois plaintes déposées par le directeur de la Société de navigation sur les lacs de Neuchâtel et Morat (LNM) contre la RTS pour des publications concernant la crise traversée…",
-   "source": "RTS Info",
-   "section": "romandie"
-  },
-  {
    "title": "Le FC Sion sur le podium de Super League à la trêve",
    "link": "https://canal9.ch/fr/le-fc-sion-sur-le-podium-de-super-league-a-la-treve/",
    "date": "2026-12-21T17:31:43+00:00",
@@ -441,86 +737,6 @@
    "summary": "Brand purpose is perhaps one of the most workshopped elements of brand strategy, but they always seem to go stale. Markets shift, audiences multiply, leadership changes, and the words on […]",
    "source": "Adweek",
    "section": "international"
-  },
-  {
-   "title": "Mohamed Mounir, star de la musique égyptienne, est mort à 72 ans",
-   "link": "https://www.rts.ch/info/culture/musiques/2026/article/mohamed-mounir-star-de-la-musique-egyptienne-est-mort-a-72-ans-29455627.html?rts_source=rss_t",
-   "date": "2026-12-21T16:35:11+00:00",
-   "summary": "Mohamed Mounir, star de la pop égyptienne dont il a été l'un des pionniers, est mort à l'âge de 72 ans, a annoncé lundi le ministère de la Culture, après une longue carrière marquée par des textes engagés et son attachement à ses racines nubiennes.",
-   "source": "RTS Info",
-   "section": "romandie"
-  },
-  {
-   "title": "TAGESINFO vom 21.12.2026",
-   "link": "https://canal9.ch/de/tagesinfo-vom-21-12-2026/",
-   "date": "2026-12-21T16:33:58+00:00",
-   "summary": "LUFTSEILBAHN WILER-WEISSENRIED Lötschental: Offizielle Einweihung der provisorischen Luftseilbahn Wiler-Weissenried. CYBERANGRIFF IM WALLIS Tausende persönliche Daten von Walliser Kantonsangestellten wurden von Hackern gestohlen, auch weitere Organisationen sind betroffen.…",
-   "source": "Canal9",
-   "section": "valais"
-  },
-  {
-   "title": "Cyberangriff: Tausende persönliche Daten von Walliser Kantonsangestellten wurden von Hackern gestohlen, auch weitere Organisationen sind betroffen.",
-   "link": "https://canal9.ch/de/cyberangriff-tausende-personliche-daten-von-walliser-kantonsangestellten-wurden-von-hackern-gestohlen-auch-weitere-organisationen-sind-betroffen/",
-   "date": "2026-12-21T16:25:50+00:00",
-   "summary": "Nestlé, Rolex, Galaxus … Fast täglich kommen in diesem Monat neue Unternehmen hinzu, die Opfer von Cyberangriffen werden. Dabei werden häufig Kundendaten gestohlen. Cyberkriminelle nutzen diese Informationen, um beispielsweise an",
-   "source": "Canal9",
-   "section": "valais"
-  },
-  {
-   "title": "Face aux cyberattaques, la BCE conseille de garder un peu d'argent liquide chez soi",
-   "link": "https://www.rts.ch/info/economie/2026/article/cybersecurite-la-bce-conseille-de-garder-de-l-argent-liquide-29455926.html?rts_source=rss_t",
-   "date": "2026-12-21T16:02:29+00:00",
-   "summary": "Face à la multiplication des cyberattaques visant les banques, les consommateurs européens devraient conserver une petite réserve d'argent liquide chez eux pour faire face à d'éventuelles perturbations, affirme lundi une responsable de la Banque centrale européenne (BCE) dans la…",
-   "source": "RTS Info",
-   "section": "romandie"
-  },
-  {
-   "title": "Le système d'aide à la conduite de Tesla a été homologué par l'Office fédéral des routes",
-   "link": "https://www.rts.ch/info/suisse/2026/article/conduite-assistee-l-ofrou-homologue-le-systeme-de-tesla-29455871.html?rts_source=rss_t",
-   "date": "2026-12-21T15:39:08+00:00",
-   "summary": "Le constructeur automobile américain Tesla peut désormais lancer son système d'aide à la conduite en Suisse. L'Office fédéral des routes l'a homologué. Les conducteurs de véhicules de cette marque pourront ainsi sous peu utiliser le nouveau système",
-   "source": "RTS Info",
-   "section": "romandie"
-  },
-  {
-   "title": "Führung reagiert auf Mitarbeiterprotest",
-   "link": "https://www.persoenlich.com/medien/fuhrung-reagiert-auf-mitarbeiterprotest",
-   "date": "2026-12-21T15:35:00+01:00",
-   "summary": "Transformation verzögert sich, trotzdem hält RTS an ihren Zielen fest. So sind keine weiteren Stellenstreichungen geplant.",
-   "source": "watson.ch",
-   "section": "romandie"
-  },
-  {
-   "title": "Basketball: comment Monthey gère-t-il un changement de coach en pleine saison?",
-   "link": "https://canal9.ch/fr/basketball-comment-monthey-gere-t-il-un-changement-de-coach-en-pleine-saison/",
-   "date": "2026-12-21T15:16:45+00:00",
-   "summary": "En basketball, le BBC Monthey-Chablais doit gérer un changement de coach en cours de saison. Emmanuel Hoerter, le nouveau coach français des Jaune et Vert, n’a pas pu emmener son",
-   "source": "Canal9",
-   "section": "valais"
-  },
-  {
-   "title": "Top 2026: notre sélection des livres qui ont marqué l'année",
-   "link": "https://www.rts.ch/info/culture/livres/2026/article/litterature-notre-selection-des-meilleurs-livres-de-2026-29448649.html?rts_source=rss_t",
-   "date": "2026-12-21T15:10:12+00:00",
-   "summary": "Le journaliste et spécialiste de littérature du podcast QWERTZ Nicolas Julliard livre son best of des parutions de 2026, entre des premiers romans fascinants, des plumes d’exception et l’intelligence artificielle en embuscade.",
-   "source": "RTS Info",
-   "section": "romandie"
-  },
-  {
-   "title": "Cyberattaques: les pirates boostés à l’IA",
-   "link": "https://canal9.ch/fr/cyberattaques-les-pirates-boostes-a-lia/",
-   "date": "2026-12-21T15:02:22+00:00",
-   "summary": "Les cyberattaques qui menacent de plus en plus les organisations et entreprises valaisannes. Avec l’utilisation de l’intelligence artificielle, les hackers sont toujours plus redoudables. Un entrepreneur valaisan témoigne. Plus d’informations",
-   "source": "Canal9",
-   "section": "valais"
-  },
-  {
-   "title": "Un site néolithique majeur découvert dans la commune vaudoise de Pomy",
-   "link": "https://www.rts.ch/info/regions/vaud/2026/article/pomy-un-site-neolithique-majeur-de-6-000-ans-decouvert-29455856.html?rts_source=rss_t",
-   "date": "2026-12-21T14:56:32+00:00",
-   "summary": "Les vestiges d'un village néolithique ont été découverts à Pomy, dans le Nord vaudois. Des analyses radiocarbone sur des fragments de céramique et d'objets de pierre ont permis de dater le site entre 4360 et 4240 avant notre ère, soit durant le 5e millénaire av. JC.",
-   "source": "RTS Info",
-   "section": "romandie"
   },
   {
    "title": "X va masquer les compteurs de likes et de republications dans son fil d’actualité",
@@ -555,14 +771,6 @@
    "section": "com-france"
   },
   {
-   "title": "Taxi Questions – Course 346a avec Maryvonne Marchon",
-   "link": "https://canal9.ch/fr/taxi-questions-course-346a-avec-maryvonne-marchon/",
-   "date": "2026-12-21T14:41:55+00:00",
-   "summary": "",
-   "source": "Canal9",
-   "section": "valais"
-  },
-  {
    "title": "Google durcit l’accès à son moteur de recherche pour lutter contre le pillage de ses données",
    "link": "https://siecledigital.fr/2026/12/21/google-durcit-lacces-a-son-moteur-de-recherche-pour-lutter-contre-le-pillage-de-ses-donnees/",
    "date": "2026-12-21T14:35:21+00:00",
@@ -587,22 +795,6 @@
    "section": "international"
   },
   {
-   "title": "L'éditeur TX Group vend le bâtiment de la mythique imprimerie de Bussigny",
-   "link": "https://www.rts.ch/info/regions/vaud/2026/article/vaud-tx-group-vend-l-ancienne-imprimerie-de-bussigny-29455785.html?rts_source=rss_t",
-   "date": "2026-12-21T14:25:50+00:00",
-   "summary": "Le groupe de médias zurichois TX Group a annoncé lundi matin avoir vendu le bâtiment de son imprimerie à Bussigny, dans le canton de Vaud. Le centre d'impression avait cessé ses activités au printemps 2025. Le prix de vente reste confidentiel.",
-   "source": "RTS Info",
-   "section": "romandie"
-  },
-  {
-   "title": "Le téléphérique provisoire qui doit faciliter l'accès à la région de Blatten a été inauguré",
-   "link": "https://www.rts.ch/info/regions/valais/2026/article/blatten-le-telepherique-provisoire-d-acces-est-inaugure-29455263.html?rts_source=rss_t",
-   "date": "2026-12-21T14:15:29+00:00",
-   "summary": "L'accessibilité vers Blatten est désormais garantie en toute saison. Le téléphérique provisoire qui relie le village de Wiler et le hameau de Weissenried, en service depuis le 13 décembre, a officiellement été inauguré lundi en présence des autorités communales et cantonales.",
-   "source": "RTS Info",
-   "section": "romandie"
-  },
-  {
    "title": "Wednesday, Dec. 16 Daily Cable News Ratings: The Five Back on Top",
    "link": "https://www.adweek.com/tvnewser/wednesday-dec-16-2026-daily-cable-news-ratings/",
    "date": "2026-12-21T14:10:12+00:00",
@@ -611,52 +803,12 @@
    "section": "international"
   },
   {
-   "title": "D’où provient réellement le gaz consommé en Suisse?",
-   "link": "https://www.rts.ch/info/economie/2026/article/gaz-en-suisse-d-ou-provient-reellement-le-gaz-consomme-29452388.html?rts_source=rss_t",
-   "date": "2026-12-21T13:52:32+00:00",
-   "summary": "La Suisse importe la quasi-totalité du gaz qu’elle consomme via les pays voisins. Mais faute de statistiques sur son origine, il est difficile de savoir si du gaz russe continue d’alimenter le pays malgré les restrictions en vigueur.",
-   "source": "RTS Info",
-   "section": "romandie"
-  },
-  {
-   "title": "Opérations reportées et patients déplacés en raison de la panne informatique aux Hôpitaux universitaires de Genève",
-   "link": "https://www.rts.ch/info/regions/geneve/2026/article/hug-une-importante-panne-informatique-perturbe-les-soins-29455754.html?rts_source=rss_t",
-   "date": "2026-12-21T13:48:14+00:00",
-   "summary": "Les Hôpitaux universitaires de Genève (HUG) ont subi une importante panne informatique toute la journée de lundi, les contraignant à fonctionner à un rythme réduit. La piste d’une cyberattaque est toutefois écartée à ce stade, assure l’établissement.",
-   "source": "RTS Info",
-   "section": "romandie"
-  },
-  {
-   "title": "La RTS reporte la transformation de RTS Première et annoncera un calendrier en janvier",
-   "link": "https://www.rts.ch/info/suisse/2026/article/rts-premiere-la-rts-decale-la-transformation-de-la-chaine-29455550.html?rts_source=rss_t",
-   "date": "2026-12-21T12:31:00+00:00",
-   "summary": "La RTS adapte le calendrier du projet de refonte de sa première chaîne. Elle tient compte des besoins exprimés récemment par le personnel. Elle prend aussi en considération la charge de travail des équipes. Celles-ci sont mobilisées par les économies liées à la baisse de la…",
-   "source": "RTS Info",
-   "section": "romandie"
-  },
-  {
    "title": "Interact Media Group mise sur le numérique gratuit pour renforcer ses 22 titres régionaux",
    "link": "https://cominmag.ch/interact-media-group-mise-sur-le-numerique-gratuit-pour-renforcer-ses-22-titres-regionaux/",
    "date": "2026-12-21T12:26:16+00:00",
    "summary": "Interact Media Group (IMG) poursuit son développement sur le marché de la presse régionale suisse. Après avoir repris en avril 2026 les 22 journaux gratuits de Zeitungshaus AG, le groupe annonce la modernisation de l’ensemble de leurs sites internet et le lancement d’une…",
    "source": "Cominmag",
    "section": "com-suisse"
-  },
-  {
-   "title": "CNN Underscored Receives Early Present During Holiday Season",
-   "link": "https://www.adweek.com/commerce/cnn-underscored-receives-early-present-during-holiday-season/",
-   "date": "2026-12-21T12:09:30+00:00",
-   "summary": "Propelling CNN Underscored’s success were a refreshed editorial strategy and a first-ever Cyber Monday livestream.",
-   "source": "Adweek",
-   "section": "international"
-  },
-  {
-   "title": "Deux nouveaux directeurs généraux prennent les rênes de Migros, Thomas Eisele remplace Mario Irminger",
-   "link": "https://www.rts.ch/info/economie/2026/article/migros-deux-nouveaux-directeurs-generaux-prennent-les-renes-29455490.html?rts_source=rss_t",
-   "date": "2026-12-21T12:07:26+00:00",
-   "summary": "Des changements interviennent à la tête de Migros: Thomas Eisele succèdera à Mario Irminger en tant que directeur général de la future coopérative du groupe Migros dès juillet prochain. Martin Lutz dirigera, lui, à compter de la même date, Migros Supermarché, remplaçant Peter…",
-   "source": "RTS Info",
-   "section": "romandie"
   },
   {
    "title": "Biggie fait de l’IA un ressort créatif pour recruter les futurs douaniers suisses",
@@ -675,52 +827,12 @@
    "section": "com-suisse"
   },
   {
-   "title": "Roku Predicts a Surge in Sports Costs, Interactive Ads and Local Spending in 2027",
-   "link": "https://www.adweek.com/convergent-tv/roku-predicts-a-surge-in-sports-costsinteractive-ads-and-local-spending-in-2027/",
-   "date": "2026-12-21T11:47:21+00:00",
-   "summary": "Fox Corp. platform gets some pushback from outside experts.",
-   "source": "Adweek",
-   "section": "international"
-  },
-  {
-   "title": "Guy Parmelin: \"Même si je suis jeune en comparaison internationale, c'est le moment de me consacrer à ma famille\"",
-   "link": "https://www.rts.ch/info/suisse/2026/article/guy-parmelin-c-est-le-moment-de-me-consacrer-a-ma-famille-29454515.html?rts_source=rss_t",
-   "date": "2026-12-21T11:43:32+00:00",
-   "summary": "Quelques jours avant de quitter ses fonctions, Guy Parmelin est venu dans La Matinale tirer le bilan de ses années au Conseil fédéral. L'occasion pour le Vaudois de répondre, non sans humour, à des questions des auditrices et auditeurs.",
-   "source": "RTS Info",
-   "section": "romandie"
-  },
-  {
    "title": "RTS Première revoit son calendrier de transformation, mais maintient son ambition numérique",
    "link": "https://cominmag.ch/rts-premiere-revoit-son-calendrier-de-transformation-mais-maintient-son-ambition-numerique/",
    "date": "2026-12-21T11:42:32+00:00",
    "summary": "La direction de la RTS a décidé de revoir le calendrier de la refonte de RTS Première afin de tenir compte des préoccupations exprimées par les collaborateurs et de la charge de travail des équipes. Si le lancement de la nouvelle grille est repoussé, les orientations…",
    "source": "Cominmag",
    "section": "com-suisse"
-  },
-  {
-   "title": "Dentsu Lays Off More Than 200 Employees in the Americas",
-   "link": "https://www.adweek.com/agencies/dentsu-lays-off-more-than-200-employees-in-the-americas/",
-   "date": "2026-12-21T11:30:57+00:00",
-   "summary": "Dentsu laid off around 200 of its employees in the Americas.",
-   "source": "Adweek",
-   "section": "international"
-  },
-  {
-   "title": "Crans-Montana: l’expo photo de Yann Arthus-Bertrand dévoilée ainsi qu’un film",
-   "link": "https://canal9.ch/fr/crans-montana-lexpo-photo-de-yann-arthus-bertrand-devoilee-ainsi-quun-film/",
-   "date": "2026-12-21T11:30:26+00:00",
-   "summary": "Le projet photo de Yann Arthus-Bertrand a été officiellement inauguré samedi à Crans-Montana. Une centaine de photographies issues de « Valais, un album de famille » sont désormais visibles en plein air",
-   "source": "Canal9",
-   "section": "valais"
-  },
-  {
-   "title": "Amazon Brings Alexa for Shopping to Instinct",
-   "link": "https://www.adweek.com/commerce/amazon-brings-alexa-for-shopping-to-instinct/",
-   "date": "2026-12-21T11:29:04+00:00",
-   "summary": "20% of Instinct's active users look for shopping recommendations.",
-   "source": "Adweek",
-   "section": "international"
   },
   {
    "title": "Donald Trump reste la personnalité la plus médiatisée en France selon Tagaday",
@@ -859,22 +971,6 @@
    "section": "com-france"
   },
   {
-   "title": "Stagwell Sells Brands Ads Only Bots Will Read",
-   "link": "https://www.adweek.com/media/stagwell-agent-ads-brands-advertise-ai-mobian/",
-   "date": "2026-12-21T08:00:00+00:00",
-   "summary": "A Mobian partnership lets advertisers put brand facts in front of AI agents, giving publishers a way to make money from bot traffic.",
-   "source": "Adweek",
-   "section": "international"
-  },
-  {
-   "title": "Das sind die zehn meistgelesenen Texte",
-   "link": "https://www.persoenlich.com/medien/das-sind-die-zehn-meistgelesenen-texte-1",
-   "date": "2026-12-21T07:15:00+01:00",
-   "summary": "Das Jahr 2026 auf persoenlich.com: Der Sparkurs bei SRF, die Causa Fischer und die Aussetzer eines Korrespondenten vor laufender Kamera haben die Leserinnen und Leser besonders beschäftigt. Ebenso bewegten Abschiede von prägenden Figuren der Branche. Das sind die zehn…",
-   "source": "watson.ch",
-   "section": "romandie"
-  },
-  {
    "title": "4 formations pour apprendre à utiliser Google Analytics",
    "link": "https://www.blogdumoderateur.com/selection-formation-google-anaytics-331/",
    "date": "2026-12-21T07:00:45+00:00",
@@ -889,22 +985,6 @@
    "summary": "Les marques investissent de plus en plus sur BeReal. Marion Bayet nous explique comment s'y faire une place, sans algorithme ni viralité.",
    "source": "Blog du Modérateur",
    "section": "com-france"
-  },
-  {
-   "title": "Citi Taps Ex-JPMorgan Chase Exec Kristin Faucher to Push Its Cards Deeper Into Culture",
-   "link": "https://www.adweek.com/brand-marketing/citi-taps-ex-jpmorgan-chase-exec-kristin-faucher-to-push-its-cards-deeper-into-culture/",
-   "date": "2026-12-21T06:00:00+00:00",
-   "summary": "The former Chase Sapphire marketer will oversee a 100-plus-person team spanning advertising, events, social and an in-house agency.",
-   "source": "Adweek",
-   "section": "international"
-  },
-  {
-   "title": "Read All of ADWEEK’s Coverage on The Trade Desk This Year",
-   "link": "https://www.adweek.com/programmatic/read-all-of-adweeks-coverage-on-the-trade-desk-this-year/",
-   "date": "2026-12-21T06:00:00+00:00",
-   "summary": "From holding companies walking back on OpenPath, an executive exodus to layoffs and a bet on AI agents, here's how the largest independent DSP's year unfolded.",
-   "source": "Adweek",
-   "section": "international"
   },
   {
    "title": "Nike finds a win in ‘Grand Theft Auto’ merch, even as it reports revenue miss",
@@ -959,14 +1039,6 @@
    "link": "https://shows.acast.com/les-actus-du-jour-hugo-decrypte/episodes/lia-vient-de-franchir-un-nouveau-cap-quen-est-il-reellement",
    "date": "2026-12-19T19:24:15+00:00",
    "summary": "Chaque jour, en moins de 10 minutes, un résumé de l’actualité du jour. Rapide, facile, accessible. 📺 Pour découvrir et vous abonner à notre chaine YouTube \"Grands Formats\" (interviews, enquêtes, reportages) : hugodecrypte.com/grands-formats 💼 Pour trouver un stage, alternance ou CDD/CDI : hugodecrypte.com/jobboard 🗞️ L'essentiel de l'actualité, gratuitement, par email : hugodecrypte.com/newsletter Et pour suivre l'actualité sur Instagram : hugodecrypte.com/insta-hd 🔗 DES LIENS POUR EN SAVOIR PLUS SINGULARITÉ ? : France 24 , Euronews , Numerama , BBC MANIFESTATIONS : Le Monde , Le Parisien BUDGET : Le Parisien , LCP , Le Monde LUIGI MANGIONE : Le Monde , TV5Monde AFD ALLEMAGNE : Courrier International , Le Monde SOUTIENS-GORGE REMBOURSÉS : Le Parisien , TF1 Info Écriture : Léah Boukobza - Samy Rabbata - Arnisa Qorolli - Hugo Travers Hébergé par Acast. Visitez acast.com/privacy pour plus d'informations.",
-   "source": "HugoDécrypte (podcast)",
-   "section": "international"
-  },
-  {
-   "title": "(Pop) Vers une réforme historique de la BBC… HugoDécrypte",
-   "link": "https://shows.acast.com/les-actus-du-jour-hugo-decrypte/episodes/pop-vers-une-reforme-historique-de-la-bbc-hugodecrypte",
-   "date": "2026-12-19T12:00:00+00:00",
-   "summary": "Chaque jour, en quelques minutes, un résumé de l’actualité culturelle. Rapide, facile, accessible. **📺 Pour découvrir et vous abonner à notre chaine YouTube \"Grands Formats\" (interviews, enquêtes, reportages) : https://hugodecrypte.com/gfpodcast** **💼 Pour trouver un stage, alternance ou CDD/CDI : https://hugodecrypte.com/jobboardpodcast** **🗞️ L'essentiel de l'actualité, gratuitement, par email : https://hugodecrypte.com/kesselpodcast** Et pour suivre l'actualité sur Instagram : ** https://hugodecrypte.com/instapodcast** DES LIENS POUR EN SAVOIR PLUS BBC Redevance : TV5 Monde , The Media Leader , Le HuffPost , Radio France Presque Villageois : Candidature , 20 Minutes , Le Parisien Méli-Mélo : BFMTV , Bande-annonce Feux de l’Amour : Sud Ouest , Le Parisien Concert Clair Obscur : BFMTV , Journal du Geek Écriture : Eden Ayach Incarnation : Eden Ayach Hébergé par Acast. Visitez acast.com/privacy pour plus d'informations.",
    "source": "HugoDécrypte (podcast)",
    "section": "international"
   }
