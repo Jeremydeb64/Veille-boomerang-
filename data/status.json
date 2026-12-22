@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T01:52:43.622937+00:00",
+ "generated_at": "2026-12-22T09:34:38.255275+00:00",
  "window_hours": 72,
  "sources": [
   {
@@ -56,7 +56,7 @@
    "url": "https://www.cominmag.ch/feed/",
    "ok": true,
    "items_in_feed": 20,
-   "kept": 8
+   "kept": 9
   },
   {
    "name": "Blog du Modérateur",
@@ -64,7 +64,7 @@
    "url": "https://www.blogdumoderateur.com/feed/",
    "ok": true,
    "items_in_feed": 30,
-   "kept": 4
+   "kept": 5
   },
   {
    "name": "CB News",
@@ -104,7 +104,7 @@
    "url": "https://digiday.com/feed/",
    "ok": true,
    "items_in_feed": 15,
-   "kept": 5
+   "kept": 9
   },
   {
    "name": "HugoDécrypte (podcast)",
