@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T02:56:39.718419+00:00",
+ "generated_at": "2026-12-23T10:56:50.561573+00:00",
  "window_hours": 72,
  "sources": [
   {
@@ -24,7 +24,7 @@
    "url": "https://www.rts.ch/info/?format=rss/news",
    "ok": true,
    "items_in_feed": 25,
-   "kept": 25
+   "kept": 24
   },
   {
    "name": "RTS Sport",
@@ -64,7 +64,7 @@
    "url": "https://www.blogdumoderateur.com/feed/",
    "ok": true,
    "items_in_feed": 30,
-   "kept": 8
+   "kept": 9
   },
   {
    "name": "CB News",
@@ -104,7 +104,7 @@
    "url": "https://digiday.com/feed/",
    "ok": true,
    "items_in_feed": 15,
-   "kept": 11
+   "kept": 14
   },
   {
    "name": "HugoDécrypte (podcast)",
