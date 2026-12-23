@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T18:13:43.990122+00:00",
+ "generated_at": "2026-12-23T23:31:45.767158+00:00",
  "window_hours": 72,
  "sources": [
   {
@@ -54,8 +54,9 @@
    "name": "Cominmag",
    "section": "com-suisse",
    "url": "https://www.cominmag.ch/feed/",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "ok": true,
+   "items_in_feed": 20,
+   "kept": 16
   },
   {
    "name": "Blog du Modérateur",
@@ -110,8 +111,8 @@
    "section": "international",
    "url": "https://feeds.acast.com/public/shows/95497e34-ecc2-596a-b910-bb3342918621",
    "ok": true,
-   "items_in_feed": 2079,
-   "kept": 4
+   "items_in_feed": 2080,
+   "kept": 5
   }
  ]
 }
