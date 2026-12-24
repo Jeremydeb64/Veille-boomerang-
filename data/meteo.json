@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T23:31+00:00",
+ "updated": "2026-12-24T03:43+00:00",
  "villes": [
   {
    "ville": "Sierre",
    "temp": 4,
-   "code": 3,
-   "ciel": "Couvert",
+   "code": 2,
+   "ciel": "Partiellement nuageux",
    "min": 3,
    "max": 12
   },
@@ -14,8 +14,8 @@
    "temp": 5,
    "code": 3,
    "ciel": "Couvert",
-   "min": 5,
-   "max": 8
+   "min": 4,
+   "max": 9
   }
  ]
 }
