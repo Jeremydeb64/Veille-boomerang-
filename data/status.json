@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T03:23:34.705286+00:00",
+ "generated_at": "2026-12-25T11:07:19.527253+00:00",
  "window_hours": 72,
  "sources": [
   {
@@ -7,7 +7,7 @@
    "section": "valais",
    "url": "https://www.google.ch/alerts/feeds/14496248055981864364/14909747585599268409",
    "ok": true,
-   "items_in_feed": 11,
+   "items_in_feed": 20,
    "kept": 0
   },
   {
@@ -64,7 +64,7 @@
    "url": "https://www.blogdumoderateur.com/feed/",
    "ok": true,
    "items_in_feed": 30,
-   "kept": 6
+   "kept": 3
   },
   {
    "name": "CB News",
@@ -88,7 +88,7 @@
    "url": "https://www.abondance.com/feed",
    "ok": true,
    "items_in_feed": 20,
-   "kept": 2
+   "kept": 1
   },
   {
    "name": "Adweek",
@@ -104,7 +104,7 @@
    "url": "https://digiday.com/feed/",
    "ok": true,
    "items_in_feed": 15,
-   "kept": 14
+   "kept": 12
   },
   {
    "name": "HugoDécrypte (podcast)",
