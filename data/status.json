@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T10:38:11.941757+00:00",
+ "generated_at": "2026-12-26T16:40:01.734310+00:00",
  "window_hours": 72,
  "sources": [
   {
@@ -7,7 +7,7 @@
    "section": "valais",
    "url": "https://www.google.ch/alerts/feeds/14496248055981864364/14909747585599268409",
    "ok": true,
-   "items_in_feed": 14,
+   "items_in_feed": 4,
    "kept": 0
   },
   {
@@ -48,7 +48,7 @@
    "url": "https://www.persoenlich.com/rss/news.xml",
    "ok": true,
    "items_in_feed": 10,
-   "kept": 10
+   "kept": 3
   },
   {
    "name": "Cominmag",
@@ -56,7 +56,7 @@
    "url": "https://www.cominmag.ch/feed/",
    "ok": true,
    "items_in_feed": 20,
-   "kept": 8
+   "kept": 1
   },
   {
    "name": "Blog du Modérateur",
@@ -80,7 +80,7 @@
    "url": "https://siecledigital.fr/feed/",
    "ok": true,
    "items_in_feed": 20,
-   "kept": 9
+   "kept": 5
   },
   {
    "name": "Abondance",
@@ -96,7 +96,7 @@
    "url": "https://www.adweek.com/feed/",
    "ok": true,
    "items_in_feed": 10,
-   "kept": 5
+   "kept": 1
   },
   {
    "name": "Digiday",
@@ -104,7 +104,7 @@
    "url": "https://digiday.com/feed/",
    "ok": true,
    "items_in_feed": 15,
-   "kept": 7
+   "kept": 6
   },
   {
    "name": "HugoDécrypte (podcast)",
@@ -112,7 +112,7 @@
    "url": "https://feeds.acast.com/public/shows/95497e34-ecc2-596a-b910-bb3342918621",
    "ok": true,
    "items_in_feed": 2084,
-   "kept": 6
+   "kept": 5
   }
  ]
 }
