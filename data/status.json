@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T23:12:37.219856+00:00",
+ "generated_at": "2026-12-26T03:23:34.170362+00:00",
  "window_hours": 72,
  "sources": [
   {
@@ -22,9 +22,8 @@
    "name": "RTS Info",
    "section": "romandie",
    "url": "https://www.rts.ch/info/?format=rss/news",
-   "ok": true,
-   "items_in_feed": 25,
-   "kept": 25
+   "ok": false,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "name": "RTS Sport",
@@ -46,8 +45,9 @@
    "name": "watson.ch",
    "section": "romandie",
    "url": "https://www.persoenlich.com/rss/news.xml",
-   "ok": false,
-   "error": "URLError: <urlopen error timed out>"
+   "ok": true,
+   "items_in_feed": 10,
+   "kept": 10
   },
   {
    "name": "Cominmag",
@@ -85,9 +85,8 @@
    "name": "Abondance",
    "section": "com-france",
    "url": "https://www.abondance.com/feed",
-   "ok": true,
-   "items_in_feed": 20,
-   "kept": 0
+   "ok": false,
+   "error": "URLError: <urlopen error timed out>"
   },
   {
    "name": "Adweek",
