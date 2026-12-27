@@ -1,7 +1,15 @@
 {
- "generated_at": "2026-12-27T00:05:38.691585+00:00",
+ "generated_at": "2026-12-27T06:36:04.177007+00:00",
  "window_hours": 72,
  "articles": [
+  {
+   "title": "Une bousculade fait au moins 9 morts avant un concert du rappeur Tiakola au Cameroun",
+   "link": "https://www.rts.ch/education/monde-et-societe/monde/2026/article/cameroun-au-moins-9-morts-dans-une-bousculade-au-concert-de-tiakola-29459721.html?rts_source=rss_t",
+   "date": "2026-12-27T03:28:48+00:00",
+   "summary": "Au moins neuf personnes sont mortes dans une bousculade au Cameroun samedi alors que des spectateurs tentaient d'accéder au stade militaire de Yaoundé où devait se produire le rappeur français Tiakola, selon la radio publique camerounaise (CRTV).",
+   "source": "RTS Info",
+   "section": "romandie"
+  },
   {
    "title": "Ignazio Cassis annonce un accord sur la présidence de l'OSCE pour les quatre prochaines années",
    "link": "https://www.rts.ch/info/monde/2026/article/osce-accord-trouve-pour-les-presidences-de-2027-a-2030-29459626.html?rts_source=rss_t",
@@ -323,14 +331,6 @@
    "section": "romandie"
   },
   {
-   "title": "Comment les crises mondiales bousculent le commerce maritime",
-   "link": "https://www.rts.ch/info/monde/2026/article/commerce-maritime-la-suisse-au-c-ur-des-routes-mondiales-29452217.html?rts_source=rss_t",
-   "date": "2026-12-26T08:04:39+00:00",
-   "summary": "Les tensions géopolitiques bouleversent le commerce maritime international. Entre blocage des grandes voies traditionnelles, actes de pirateries et les nouvelles routes possibles, la RTS fait un tour d'horizon de la question à travers cinq épisodes.",
-   "source": "RTS Info",
-   "section": "romandie"
-  },
-  {
    "title": "En 2026, les jeunes Américains ont fait basculer le Congrès",
    "link": "https://www.letemps.ch/opinions/en-2026-les-jeunes-americains-ont-fait-basculer-le-congres",
    "date": "2026-12-26T07:10:01+01:00",
@@ -577,54 +577,6 @@
    "summary": "À l’heure des bilans et des projections pour 2027, les études prospectives se multiplient. Leur lecture croisée est particulièrement intéressante cette année. Car derrière la diversité des sujets abordés se dessine une conviction : nous sommes en train de changer d’époque et…",
    "source": "Cominmag",
    "section": "com-suisse"
-  },
-  {
-   "title": "Le cimetière tech 2026 : 10 services qui nous ont quittés cette année",
-   "link": "https://www.blogdumoderateur.com/cimetiere-tech-2026/",
-   "date": "2026-12-24T06:00:51+00:00",
-   "summary": "Le logiciel des flyers faits maison, un navigateur IA mort avant son premier anniversaire, un forum d'entraide vieux de 28 ans… En 2026, la tech a enterré ses pionniers comme ses nouveau-nés. Visite du cimetière, épitaphes officielles à l'appui.",
-   "source": "Blog du Modérateur",
-   "section": "com-france"
-  },
-  {
-   "title": "Digiday’s guide to what’s in and out for publishers in 2027",
-   "link": "https://digiday.com/media/digidays-guide-to-whats-in-and-out-for-publishers-in-2027/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-   "date": "2026-12-24T05:01:00+00:00",
-   "summary": "2026 was the year Google Zero went from publisher bogeyman to planning assumption. Here’s Digiday’s guide to what’s in and out for publishers in 2027.",
-   "source": "Digiday",
-   "section": "international"
-  },
-  {
-   "title": "TikTok Shop looks back on 2026 and sees creators everywhere",
-   "link": "https://digiday.com/marketing/tiktok-shop-looks-back-on-2026-and-sees-creators-everywhere/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-   "date": "2026-12-24T05:01:00+00:00",
-   "summary": "As AI agents threaten to reshape online shopping, TikTok Shop is betting that creators, livestreams and human connection will remain central to how people discover and buy products.",
-   "source": "Digiday",
-   "section": "international"
-  },
-  {
-   "title": "Digiday+ Research: How content formats shape creator campaign performance",
-   "link": "https://digiday.com/marketing/digiday-research-how-content-formats-shape-creator-campaign-performance/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-   "date": "2026-12-24T05:01:00+00:00",
-   "summary": "Creator-brand partnerships have expanded over the past year as brands continue to build out their creator marketing strategies.",
-   "source": "Digiday",
-   "section": "international"
-  },
-  {
-   "title": "The creator economy’s winners and losers of 2026",
-   "link": "https://digiday.com/media/the-creator-economys-winners-and-losers-of-2026/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-   "date": "2026-12-24T05:01:00+00:00",
-   "summary": "TikTok Shop, creators as broadcast channels, transactional content, AI slop; where does it fall on the creator economy success scale?",
-   "source": "Digiday",
-   "section": "international"
-  },
-  {
-   "title": "Les banques européennes s’inquiètent d’une cyberattaque, explications",
-   "link": "https://shows.acast.com/les-actus-du-jour-hugo-decrypte/episodes/les-banques-europeennes-sinquietent-dune-cyberattaque-explic",
-   "date": "2026-12-24T05:00:00+00:00",
-   "summary": "Chaque jour, en moins de 10 minutes, un résumé de l’actualité du jour. Rapide, facile, accessible. 📺 Pour découvrir et vous abonner à notre chaine YouTube \"Grands Formats\" (interviews, enquêtes, reportages) : hugodecrypte.com/grands-formats 💼 Pour trouver un stage, alternance ou CDD/CDI : hugodecrypte.com/jobboard 🗞️ L'essentiel de l'actualité, gratuitement, par email : hugodecrypte.com/newsletter Et pour suivre l'actualité sur Instagram : hugodecrypte.com/insta-hd 🔗 DES LIENS POUR EN SAVOIR PLUS BCE CYBER : Franceinfo , BCE , Le Monde , Notre vidéo 1 , Notre vidéo 2 UKRAINE : France 24 , BFM TRUMP EISENKOT : Libération , France Info DISPARITION LUKA : Le Monde , BFM STARSHIP : Libération , France Info CLINT EASTWOOD : Le Monde , BFM Écriture : Blanche Vathonne - Léah Boukobza - Samy Rabbata - Hugo Travers - Ulysse Busnel Hébergé par Acast. Visitez acast.com/privacy pour plus d'informations.",
-   "source": "HugoDécrypte (podcast)",
-   "section": "international"
   }
  ]
 }
