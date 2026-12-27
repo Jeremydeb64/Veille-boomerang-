@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T20:28:43.710047+00:00",
+ "generated_at": "2026-12-27T00:05:38.691585+00:00",
  "window_hours": 72,
  "sources": [
   {
@@ -7,7 +7,7 @@
    "section": "valais",
    "url": "https://www.google.ch/alerts/feeds/14496248055981864364/14909747585599268409",
    "ok": true,
-   "items_in_feed": 10,
+   "items_in_feed": 9,
    "kept": 0
   },
   {
@@ -48,7 +48,7 @@
    "url": "https://www.persoenlich.com/rss/news.xml",
    "ok": true,
    "items_in_feed": 10,
-   "kept": 3
+   "kept": 1
   },
   {
    "name": "Cominmag",
