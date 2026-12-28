@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T23:17:10.909443+00:00",
+ "generated_at": "2026-12-28T03:20:55.132124+00:00",
  "window_hours": 72,
  "sources": [
   {
@@ -86,9 +86,8 @@
    "name": "Abondance",
    "section": "com-france",
    "url": "https://www.abondance.com/feed",
-   "ok": true,
-   "items_in_feed": 20,
-   "kept": 0
+   "ok": false,
+   "error": "URLError: <urlopen error timed out>"
   },
   {
    "name": "Adweek",
