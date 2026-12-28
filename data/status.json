@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T12:30:11.101316+00:00",
+ "generated_at": "2026-12-28T23:00:02.585062+00:00",
  "window_hours": 72,
  "sources": [
   {
@@ -7,7 +7,7 @@
    "section": "valais",
    "url": "https://www.google.ch/alerts/feeds/14496248055981864364/14909747585599268409",
    "ok": true,
-   "items_in_feed": 5,
+   "items_in_feed": 20,
    "kept": 0
   },
   {
@@ -16,7 +16,7 @@
    "url": "https://canal9.ch/feed/",
    "ok": true,
    "items_in_feed": 10,
-   "kept": 5
+   "kept": 9
   },
   {
    "name": "RTS Info",
@@ -24,7 +24,7 @@
    "url": "https://www.rts.ch/info/?format=rss/news",
    "ok": true,
    "items_in_feed": 25,
-   "kept": 24
+   "kept": 25
   },
   {
    "name": "RTS Sport",
@@ -48,7 +48,7 @@
    "url": "https://www.persoenlich.com/rss/news.xml",
    "ok": true,
    "items_in_feed": 10,
-   "kept": 1
+   "kept": 4
   },
   {
    "name": "Cominmag",
@@ -96,7 +96,7 @@
    "url": "https://www.adweek.com/feed/",
    "ok": true,
    "items_in_feed": 10,
-   "kept": 2
+   "kept": 6
   },
   {
    "name": "Digiday",
@@ -111,8 +111,8 @@
    "section": "international",
    "url": "https://feeds.acast.com/public/shows/95497e34-ecc2-596a-b910-bb3342918621",
    "ok": true,
-   "items_in_feed": 2085,
-   "kept": 1
+   "items_in_feed": 2086,
+   "kept": 2
   }
  ]
 }
