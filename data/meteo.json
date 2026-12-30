@@ -1,21 +1,21 @@
 {
- "updated": "2026-12-30T02:15+00:00",
+ "updated": "2026-12-30T09:54+00:00",
  "villes": [
   {
    "ville": "Sierre",
-   "temp": 0,
-   "code": 45,
-   "ciel": "Brouillard",
+   "temp": 3,
+   "code": 3,
+   "ciel": "Couvert",
    "min": 0,
-   "max": 8
+   "max": 7
   },
   {
    "ville": "Lausanne",
-   "temp": 5,
-   "code": 2,
-   "ciel": "Partiellement nuageux",
-   "min": 4,
-   "max": 10
+   "temp": 4,
+   "code": 3,
+   "ciel": "Couvert",
+   "min": 3,
+   "max": 9
   }
  ]
 }
