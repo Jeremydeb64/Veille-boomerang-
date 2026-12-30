@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T09:54:25.736747+00:00",
+ "generated_at": "2026-12-30T18:04:36.123191+00:00",
  "window_hours": 72,
  "sources": [
   {
@@ -56,7 +56,7 @@
    "url": "https://www.cominmag.ch/feed/",
    "ok": true,
    "items_in_feed": 20,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "Blog du Modérateur",
@@ -96,7 +96,7 @@
    "url": "https://www.adweek.com/feed/",
    "ok": true,
    "items_in_feed": 10,
-   "kept": 9
+   "kept": 10
   },
   {
    "name": "Digiday",
@@ -111,8 +111,8 @@
    "section": "international",
    "url": "https://feeds.acast.com/public/shows/95497e34-ecc2-596a-b910-bb3342918621",
    "ok": true,
-   "items_in_feed": 2088,
-   "kept": 3
+   "items_in_feed": 2089,
+   "kept": 4
   }
  ]
 }
