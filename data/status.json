@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T15:46:14.417087+00:00",
+ "generated_at": "2026-12-31T22:15:09.540141+00:00",
  "window_hours": 72,
  "sources": [
   {
@@ -7,7 +7,7 @@
    "section": "valais",
    "url": "https://www.google.ch/alerts/feeds/14496248055981864364/14909747585599268409",
    "ok": true,
-   "items_in_feed": 20,
+   "items_in_feed": 18,
    "kept": 0
   },
   {
@@ -96,7 +96,7 @@
    "url": "https://www.adweek.com/feed/",
    "ok": true,
    "items_in_feed": 10,
-   "kept": 8
+   "kept": 7
   },
   {
    "name": "Digiday",
@@ -111,7 +111,7 @@
    "section": "international",
    "url": "https://feeds.acast.com/public/shows/95497e34-ecc2-596a-b910-bb3342918621",
    "ok": true,
-   "items_in_feed": 2091,
+   "items_in_feed": 2092,
    "kept": 6
   }
  ]
