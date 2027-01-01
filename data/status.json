@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T03:16:08.743272+00:00",
+ "generated_at": "2027-01-01T11:52:01.035031+00:00",
  "window_hours": 72,
  "sources": [
   {
@@ -7,7 +7,7 @@
    "section": "valais",
    "url": "https://www.google.ch/alerts/feeds/14496248055981864364/14909747585599268409",
    "ok": true,
-   "items_in_feed": 19,
+   "items_in_feed": 15,
    "kept": 0
   },
   {
@@ -48,7 +48,7 @@
    "url": "https://www.persoenlich.com/rss/news.xml",
    "ok": true,
    "items_in_feed": 10,
-   "kept": 9
+   "kept": 8
   },
   {
    "name": "Cominmag",
@@ -64,7 +64,7 @@
    "url": "https://www.blogdumoderateur.com/feed/",
    "ok": true,
    "items_in_feed": 30,
-   "kept": 4
+   "kept": 3
   },
   {
    "name": "CB News",
@@ -88,7 +88,7 @@
    "url": "https://www.abondance.com/feed",
    "ok": true,
    "items_in_feed": 20,
-   "kept": 1
+   "kept": 0
   },
   {
    "name": "Adweek",
@@ -96,7 +96,7 @@
    "url": "https://www.adweek.com/feed/",
    "ok": true,
    "items_in_feed": 10,
-   "kept": 7
+   "kept": 4
   },
   {
    "name": "Digiday",
@@ -111,8 +111,8 @@
    "section": "international",
    "url": "https://feeds.acast.com/public/shows/95497e34-ecc2-596a-b910-bb3342918621",
    "ok": true,
-   "items_in_feed": 2092,
-   "kept": 6
+   "items_in_feed": 2093,
+   "kept": 7
   }
  ]
 }
