@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T11:52:01.035031+00:00",
+ "generated_at": "2027-01-01T20:31:10.449268+00:00",
  "window_hours": 72,
  "sources": [
   {
@@ -7,7 +7,7 @@
    "section": "valais",
    "url": "https://www.google.ch/alerts/feeds/14496248055981864364/14909747585599268409",
    "ok": true,
-   "items_in_feed": 15,
+   "items_in_feed": 12,
    "kept": 0
   },
   {
@@ -111,8 +111,8 @@
    "section": "international",
    "url": "https://feeds.acast.com/public/shows/95497e34-ecc2-596a-b910-bb3342918621",
    "ok": true,
-   "items_in_feed": 2093,
-   "kept": 7
+   "items_in_feed": 2094,
+   "kept": 6
   }
  ]
 }
