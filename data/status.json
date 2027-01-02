@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T20:31:10.449268+00:00",
+ "generated_at": "2027-01-02T01:42:26.564154+00:00",
  "window_hours": 72,
  "sources": [
   {
@@ -7,7 +7,7 @@
    "section": "valais",
    "url": "https://www.google.ch/alerts/feeds/14496248055981864364/14909747585599268409",
    "ok": true,
-   "items_in_feed": 12,
+   "items_in_feed": 14,
    "kept": 0
   },
   {
@@ -48,7 +48,7 @@
    "url": "https://www.persoenlich.com/rss/news.xml",
    "ok": true,
    "items_in_feed": 10,
-   "kept": 8
+   "kept": 7
   },
   {
    "name": "Cominmag",
@@ -86,9 +86,8 @@
    "name": "Abondance",
    "section": "com-france",
    "url": "https://www.abondance.com/feed",
-   "ok": true,
-   "items_in_feed": 20,
-   "kept": 0
+   "ok": false,
+   "error": "URLError: <urlopen error timed out>"
   },
   {
    "name": "Adweek",
