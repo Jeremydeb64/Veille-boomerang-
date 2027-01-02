@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T08:32:22.899905+00:00",
+ "generated_at": "2027-01-02T15:52:22.653622+00:00",
  "window_hours": 72,
  "sources": [
   {
@@ -7,7 +7,7 @@
    "section": "valais",
    "url": "https://www.google.ch/alerts/feeds/14496248055981864364/14909747585599268409",
    "ok": true,
-   "items_in_feed": 15,
+   "items_in_feed": 20,
    "kept": 0
   },
   {
@@ -48,7 +48,7 @@
    "url": "https://www.persoenlich.com/rss/news.xml",
    "ok": true,
    "items_in_feed": 10,
-   "kept": 7
+   "kept": 6
   },
   {
    "name": "Cominmag",
@@ -72,7 +72,7 @@
    "url": "https://www.cbnews.fr/rss.xml",
    "ok": true,
    "items_in_feed": 10,
-   "kept": 9
+   "kept": 0
   },
   {
    "name": "Siècle Digital",
@@ -96,7 +96,7 @@
    "url": "https://www.adweek.com/feed/",
    "ok": true,
    "items_in_feed": 10,
-   "kept": 2
+   "kept": 0
   },
   {
    "name": "Digiday",
@@ -112,7 +112,7 @@
    "url": "https://feeds.acast.com/public/shows/95497e34-ecc2-596a-b910-bb3342918621",
    "ok": true,
    "items_in_feed": 2094,
-   "kept": 6
+   "kept": 5
   }
  ]
 }
